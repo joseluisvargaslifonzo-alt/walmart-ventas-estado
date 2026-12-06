@@ -121,6 +121,8 @@ a {{ color: {ACCENT}; }}
 .tbl td.first {{ font-weight: 600; }}
 
 /* componentes de Streamlit */
+div[data-testid="stExpander"] details {{ border: 1px solid {BORDER}; border-radius: 12px; background: transparent; }}
+div[data-testid="stExpander"] summary {{ font-weight: 600; color: {TEXT}; }}
 div[data-testid="stVerticalBlockBorderWrapper"] {{ background: {CARD}; border: 1px solid {BORDER}; border-radius: 12px; }}
 div[data-testid="stPopover"] > div > button {{ border-radius: 999px; border: 1px solid {BORDER}; background: {CARD}; }}
 button[kind="secondary"], button[kind="tertiary"] {{ border-radius: 999px !important; }}
@@ -169,9 +171,8 @@ def h2(t, s=""):
 
 def pie_de_pagina():
     st.markdown(
-        '<div class="foot"><b>Tiendas Walmart y ventas por estado.</b> Proyecto integrador de Big Data y Ciencia de Datos, '
-        'Departamento de Tecnología Digital. Vargas Lifonzo, J. L. y Puente Cabello, K. E. Asesor: Raúl López Amesquita. '
-        'Las ventas provienen de un archivo de terceros con fechas simuladas; las tiendas son del listado de noviembre de 2018.</div>',
+        '<div class="foot"><b>Tiendas Walmart y ventas por estado.</b> Proyecto integrador de Big Data y Ciencia de Datos. '
+        'Trabajo académico, sin relación con Walmart. Las ventas tienen fechas simuladas y un origen no confirmado.</div>',
         unsafe_allow_html=True)
 
 
@@ -401,17 +402,26 @@ def fig_mapa(d, col, nombre, fmt_val, modo="Magnitud", sel_abbr=None, h=480, ley
     return fig
 
 
-def fig_rho(S, h=290, titulo_ejes=True):
-    """Barras de ρ: bruto frente a controlando el tamaño del estado."""
-    lab = ["Tiendas y ventas<br>sin controlar", "Tiendas y ventas<br>controlando la población", "Tiendas por 100 mil hab.<br>y ventas por habitante"]
+def fuerza(v):
+    """Describe en palabras la fuerza de una relación entre -1 y 1."""
+    a = abs(v)
+    t = "casi nula" if a < 0.1 else "débil" if a < 0.3 else "moderada" if a < 0.5 else "fuerte"
+    return t + (" e inversa" if v < 0 and a >= 0.1 else "")
+
+
+def fig_rho(S, h=290):
+    """Barras con la fuerza de la relación entre tiendas y ventas, antes y después de descontar la población."""
+    lab = ["Tiendas y ventas", "Tiendas y ventas,<br>sin el efecto de la población", "Tiendas por habitante<br>y ventas por habitante"]
     vals = [S["rho"], S["rp"], S["rho_pc"]]
     f = go.Figure()
-    for nm, cc, idx in (("Sin controlar el tamaño del estado", CAT[0], [0]), ("Controlando el tamaño del estado", CAT[1], [1, 2])):
+    for nm, cc, idx in (("Tal cual", CAT[0], [0]), ("Descontando la población", CAT[1], [1, 2])):
         f.add_trace(go.Bar(y=[lab[i] for i in idx], x=[vals[i] for i in idx], orientation="h", name=nm, marker=dict(color=cc, cornerradius=4),
-                           text=[f"ρ = {sgn(vals[i])}" for i in idx], textposition="outside", cliponaxis=False, textfont=dict(color=TEXT, size=12),
-                           hovertemplate="%{y}<br>ρ = %{x:.3f}<extra></extra>"))
-    lay(f, h=h, mt=34, mr=58, ml=8)
-    f.update_xaxes(range=[-1, 1], title="Correlación de Spearman (ρ)" if titulo_ejes else None, zeroline=True, zerolinecolor=MUTED)
+                           hovertemplate="%{y}<br>Relación: %{x:.2f}<extra></extra>"))
+    # los valores van siempre a la derecha del cero, para que no choquen con los nombres de las barras
+    f.add_trace(go.Scatter(y=lab, x=[max(v, 0) + 0.03 for v in vals], mode="text", text=[f"{sgn(v)} ({fuerza(v)})" for v in vals],
+                           textposition="middle right", textfont=dict(color=TEXT, size=12), hoverinfo="skip", showlegend=False, cliponaxis=False))
+    lay(f, h=h, mt=34, mr=96, ml=8)
+    f.update_xaxes(range=[-1, 1], tickvals=[-1, 0, 1], ticktext=["−1", "0", "1"], title="Fuerza de la relación (−1 a 1)", zeroline=True, zerolinecolor=MUTED)
     f.update_yaxes(autorange="reversed", tickfont=dict(color=TEXT, size=11), gridcolor="rgba(0,0,0,0)")
     f.update_layout(barmode="overlay")
     return f
