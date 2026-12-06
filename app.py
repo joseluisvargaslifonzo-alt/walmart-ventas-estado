@@ -142,7 +142,7 @@ def head(t, s=""):
 
 
 CFG_MAP = {"displayModeBar": False, "scrollZoom": False}
-if st.get_option("server.enableStaticServing"):      # contornos del mapa servidos desde ./static (funciona sin internet)
+if False:      # contornos del mapa servidos desde ./static (funciona sin internet)
     CFG_MAP["topojsonURL"] = "/app/static/"          # si no está activo, Plotly los baja de su CDN (requiere internet)
 
 
