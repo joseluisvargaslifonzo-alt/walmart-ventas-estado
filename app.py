@@ -1,7 +1,8 @@
-"""Tablero (prototipo) – presencia de tiendas Walmart y ventas por estado, EE. UU.
+"""Tablero – presencia de tiendas Walmart y ventas por estado, EE. UU.
 Ejecutar:  streamlit run app.py
 """
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -142,8 +143,8 @@ def head(t, s=""):
 
 
 CFG_MAP = {"displayModeBar": False, "scrollZoom": False}
-if False:      # contornos del mapa servidos desde ./static (funciona sin internet)
-    CFG_MAP["topojsonURL"] = "/app/static/"          # si no está activo, Plotly los baja de su CDN (requiere internet)
+if os.environ.get("MAPA_LOCAL") == "1":             # modo sin internet: contornos del mapa desde ./static
+    CFG_MAP["topojsonURL"] = "app/static/"           # por defecto Plotly los baja de su CDN (necesita internet)
 
 
 def logticks(ser, prefix=""):
@@ -164,8 +165,8 @@ def pick(opts, key, default):
 c1, c2 = st.columns([5, 1.5])
 with c1:
     st.markdown('<div class="hero-t">Tiendas Walmart y ventas por estado</div>'
-                '<div class="hero-s">Estados Unidos · proyecto integrador de Big Data y Ciencia de Datos · prototipo (MVP)</div>'
-                '<span class="badge">MVP</span><span class="badge">Fechas de venta simuladas · 2022-2025</span>'
+                '<div class="hero-s">Estados Unidos · proyecto integrador de Big Data y Ciencia de Datos · Tablero interactivo</div>'
+                '<span class="badge">Fechas de venta simuladas · 2022-2025</span>'
                 '<span class="badge mut">Origen de las ventas no acreditado</span><span class="badge mut">Tiendas: listado de nov. 2018</span>',
                 unsafe_allow_html=True)
 with c2:
@@ -560,7 +561,7 @@ with tab4:
 # ───────────────────────── notas ─────────────────────────
 with tab5:
     st.markdown("""
-**Qué es esto.** Prototipo (MVP) del producto del proyecto integrador. Reproduce los resultados del informe y agrega el Spearman parcial junto al bruto.
+**Qué es esto.** Tablero del producto del proyecto integrador. Reproduce los resultados del informe y agrega el Spearman parcial junto al bruto.
 
 **Datos.** Listado de 4,654 tiendas (noviembre de 2018) · archivo de ventas minoristas de terceros (8,399 registros) · población del Censo 2020.
 Unidad de análisis: estado (52 jurisdicciones con tienda; 48 con ventas; Distrito de Columbia, Hawái, Alaska y Puerto Rico no tienen ventas en el archivo).
@@ -577,4 +578,4 @@ el estado es una unidad gruesa (no se puede bajar a ciudades o tiendas).
 """)
 
 st.markdown('<div class="foot">Proyecto integrador · Big Data y Ciencia de Datos · Vargas Lifonzo, J. L. y Puente Cabello, K. E. · Asesor: Raúl López Amesquita · '
-            'Prototipo con datos del proyecto (ventas con fechas simuladas 2022-2025; tiendas de nov. 2018).</div>', unsafe_allow_html=True)
+            'Tablero con datos del proyecto (ventas con fechas simuladas 2022-2025; tiendas de nov. 2018).</div>', unsafe_allow_html=True)
