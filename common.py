@@ -82,6 +82,10 @@ a {{ color: {ACCENT}; }}
 .fact .l {{ color: {MUTED}; font-size: .83rem; line-height: 1.4; margin-top: 4px; }}
 
 /* límites del tablero */
+.fl {{ color: {MUTED}; font-size: .8rem; margin-top: 14px; }}
+.fv {{ font-family: {SERIF}; font-size: 1.75rem; line-height: 1.15; color: {TEXT}; font-variant-numeric: lining-nums tabular-nums; }}
+.fv small {{ font-family: {SANS}; font-size: .8rem; color: {MUTED}; margin-left: 8px; }}
+.story-h {{ font-family: {SERIF}; font-size: 1.3rem; line-height: 1.25; font-weight: 500; color: {TEXT}; min-height: 3.3rem; margin-bottom: 4px; }}
 .lim {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 36px; }}
 .lim > div {{ border-top: 1px solid {BORDER}; padding: 14px 0 16px; }}
 .lim .t {{ font-weight: 600; font-size: .95rem; color: {TEXT}; margin-bottom: 4px; }}
@@ -137,6 +141,7 @@ a[data-testid="stPageLink-NavLink"] {{ border: 1px solid {BORDER}; border-radius
   .block-container {{ padding: 4.4rem 1rem 2.5rem; }}
   .page-h {{ font-size: 2.05rem; }} .page-h.sm {{ font-size: 1.75rem; }}
   .lead {{ font-size: 1.2rem; }} .h2 {{ font-size: 1.4rem; margin-top: 2rem; }}
+  .story-h {{ min-height: 0; margin-top: 1.2rem; }}
   .kpi .v {{ font-size: 1.6rem; }}
   .tbl {{ min-width: 560px; }} .gl {{ column-count: 1; }}
   .facts {{ grid-template-columns: 1fr 1fr; gap: 0 18px; border: none; }}
@@ -170,10 +175,8 @@ def h2(t, s=""):
 
 
 def pie_de_pagina():
-    st.markdown(
-        '<div class="foot"><b>Tiendas Walmart y ventas por estado.</b> Proyecto integrador de Big Data y Ciencia de Datos. '
-        'Trabajo académico, sin relación con Walmart. Las ventas tienen fechas simuladas y un origen no confirmado.</div>',
-        unsafe_allow_html=True)
+    st.markdown('<div class="foot"><b>Tiendas Walmart y ventas por estado.</b> Trabajo académico, sin relación con Walmart. Las ventas tienen fechas simuladas.</div>',
+                unsafe_allow_html=True)
 
 
 # ───────────────────────── formato ─────────────────────────
@@ -342,6 +345,8 @@ def clases(serie, fmt_val, k=5):
     """Divide los estados en k clases de igual tamaño (quintiles). Devuelve [(índices, rótulo)] de menor a mayor."""
     s = serie.sort_values(kind="stable")
     out = []
+    if len(s) == 0:
+        return out
     for parte in np.array_split(s.index.to_numpy(), min(k, len(s))):
         if len(parte):
             lo, hi = serie.loc[parte].min(), serie.loc[parte].max()
@@ -409,19 +414,52 @@ def fuerza(v):
     return t + (" e inversa" if v < 0 and a >= 0.1 else "")
 
 
-def fig_rho(S, h=290):
+def fig_rho(S, h=290, por_habitante=True):
     """Barras con la fuerza de la relación entre tiendas y ventas, antes y después de descontar la población."""
-    lab = ["Tiendas y ventas", "Tiendas y ventas,<br>sin el efecto de la población", "Tiendas por habitante<br>y ventas por habitante"]
-    vals = [S["rho"], S["rp"], S["rho_pc"]]
+    lab = ["Tal cual", "Sin el efecto<br>de la población"] if not por_habitante else [
+        "Tiendas y ventas", "Tiendas y ventas,<br>sin el efecto de la población", "Tiendas por habitante<br>y ventas por habitante"]
+    vals = [S["rho"], S["rp"]] + ([S["rho_pc"]] if por_habitante else [])
     f = go.Figure()
-    for nm, cc, idx in (("Tal cual", CAT[0], [0]), ("Descontando la población", CAT[1], [1, 2])):
+    for nm, cc, idx in (("Tal cual", CAT[0], [0]), ("Descontando la población", CAT[1], list(range(1, len(vals))))):
         f.add_trace(go.Bar(y=[lab[i] for i in idx], x=[vals[i] for i in idx], orientation="h", name=nm, marker=dict(color=cc, cornerradius=4),
                            hovertemplate="%{y}<br>Relación: %{x:.2f}<extra></extra>"))
     # los valores van siempre a la derecha del cero, para que no choquen con los nombres de las barras
     f.add_trace(go.Scatter(y=lab, x=[max(v, 0) + 0.03 for v in vals], mode="text", text=[f"{sgn(v)} ({fuerza(v)})" for v in vals],
                            textposition="middle right", textfont=dict(color=TEXT, size=12), hoverinfo="skip", showlegend=False, cliponaxis=False))
-    lay(f, h=h, mt=34, mr=96, ml=8)
+    lay(f, h=h, legend=por_habitante, mt=34 if por_habitante else 10, mr=96, ml=8)
     f.update_xaxes(range=[-1, 1], tickvals=[-1, 0, 1], ticktext=["−1", "0", "1"], title="Fuerza de la relación (−1 a 1)", zeroline=True, zerolinecolor=MUTED)
     f.update_yaxes(autorange="reversed", tickfont=dict(color=TEXT, size=11), gridcolor="rgba(0,0,0,0)")
     f.update_layout(barmode="overlay")
+    return f
+
+
+def fig_dispersion(a, xc, yc, xt, yt, rho=None, lab_by=None, h=380, por_grupo=True, color=None, grande=False):
+    """Un punto por estado, ejes logarítmicos y línea de tendencia. `a` es la tabla de estados."""
+    f = go.Figure()
+    cd = lambda s: np.stack([s.state_name, s.n_tiendas, s.ventas, s.poblacion_2020], axis=1)
+    ht = "<b>%{customdata[0]}</b><br>Tiendas: %{customdata[1]:,}<br>Ventas: $%{customdata[2]:,.0f}<br>Habitantes: %{customdata[3]:,}<extra>%{fullData.name}</extra>"
+    if por_grupo:
+        for g in GRUPOS:
+            s = a[a.grupo == g]
+            f.add_trace(go.Scatter(x=s[xc], y=s[yc], mode="markers", name=g, customdata=cd(s), hovertemplate=ht,
+                                   marker=dict(size=11, color=GCOL[g], line=dict(color=CARD, width=1.6))))
+    else:
+        f.add_trace(go.Scatter(x=a[xc], y=a[yc], mode="markers", name="Estado", customdata=cd(a), hovertemplate=ht, showlegend=False,
+                               marker=dict(size=9, color=color or ACCENT, line=dict(color=CARD, width=1.4))))
+    lx, ly = np.log10(a[xc]), np.log10(a[yc])
+    m, b0 = np.polyfit(lx, ly, 1)
+    xs = np.linspace(lx.min(), lx.max(), 20)
+    f.add_trace(go.Scatter(x=10 ** xs, y=10 ** (m * xs + b0), mode="lines", line=dict(color=MUTED, width=1.5, dash="dash"), hoverinfo="skip", showlegend=False))
+    if lab_by:
+        tp = a.sort_values(lab_by, ascending=False).head(5)
+        f.add_trace(go.Scatter(x=tp[xc], y=tp[yc], mode="text", text=tp.state_abbr, textposition="top center", textfont=dict(color=TEXT, size=11),
+                               hoverinfo="skip", showlegend=False))
+    lay(f, h=h, legend=por_grupo, mt=30 if por_grupo else 8)
+    f.update_xaxes(title=xt, **logticks(a[xc]))
+    f.update_yaxes(title=yt, **logticks(a[yc], "$" if yc == "ventas" else ""))
+    if rho is not None:
+        txt = (f"<b>{rho:.2f}</b><br><span style='font-size:11px;color:{MUTED}'>relación {fuerza(rho)}</span>" if grande
+               else f"Relación {rho:.2f}: {fuerza(rho)}")
+        f.update_layout(annotations=[dict(x=0.02, y=0.97, xref="paper", yref="paper", xanchor="left", yanchor="top", text=txt, showarrow=False, align="left",
+                                          font=dict(color=ACCENT, size=22 if grande else 13), bgcolor=BG, bordercolor=BORDER, borderpad=6)])
     return f

@@ -4,9 +4,8 @@ import streamlit as st
 from common import REPO_URL, h2
 
 st.markdown('<div class="page-h sm">Acerca del proyecto</div>'
-            '<div class="lead" style="font-size:1.3rem">Un trabajo de curso que pregunta si los estados con más tiendas Walmart venden más, '
-            'y muestra cuánto de esa relación es solo el tamaño del estado.</div>'
-            '<div class="sub">Proyecto integrador del curso Big Data y Ciencia de Datos, Departamento de Tecnología Digital. Lima, Perú, 2026-II.</div>',
+            '<div class="lead" style="font-size:1.3rem">Un trabajo de curso: ¿los estados con más tiendas Walmart venden más?</div>'
+            '<div class="sub">Proyecto integrador de Big Data y Ciencia de Datos. Departamento de Tecnología Digital, Lima, Perú, 2026-II.</div>',
             unsafe_allow_html=True)
 
 c1, c2 = st.columns([1, 1], gap="large")
@@ -19,13 +18,11 @@ with c1:
 with c2:
     h2("Qué es y qué no es")
     st.markdown(
-        '<div class="prose" style="color:#9FB0A8">Es un trabajo académico, sin relación con Walmart. Walmart es una marca de sus propietarios y aquí solo identifica '
-        'el listado de tiendas que analizamos. Las ventas vienen de un archivo de terceros, con fechas simuladas. '
-        'Por eso las cifras describen ese archivo, y el sitio no sirve para decidir dónde abrir tiendas.</div>', unsafe_allow_html=True)
+        '<div class="prose" style="color:#9FB0A8">Es un trabajo académico, sin relación con Walmart. Las ventas vienen de un archivo de terceros, con fechas simuladas. '
+        'No sirve para decidir dónde abrir tiendas.</div>', unsafe_allow_html=True)
 
 h2("Código y datos")
-st.markdown('<div class="prose" style="color:#9FB0A8">Este sitio está hecho con Streamlit y Plotly. El código y los datos están en un repositorio público de GitHub, '
-            'para que cualquiera pueda repetir las cifras.</div>', unsafe_allow_html=True)
+st.markdown('<div class="prose" style="color:#9FB0A8">Hecho con Streamlit y Plotly. El código y los datos son públicos, para repetir las cifras.</div>', unsafe_allow_html=True)
 st.write("")
 st.link_button("Ver el código en GitHub", REPO_URL, icon=":material/code:")
 

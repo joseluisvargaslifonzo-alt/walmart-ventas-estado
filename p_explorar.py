@@ -35,12 +35,13 @@ def reset_filters():
 
 def clear_sel():
     st.session_state.sel_state = "—"
+    st.session_state.map_last = None
     st.session_state.map_ver += 1
 
 
 # ───────────────────────── encabezado y filtros ─────────────────────────
 st.markdown('<div class="page-h sm">Explorar los estados</div>'
-            '<div class="sub">Elige qué mirar en el mapa y toca un estado para ver sus cifras. Recuerda que las fechas de venta son simuladas.</div>',
+            '<div class="sub">Toca un estado del mapa para ver sus cifras. Las fechas de venta son simuladas.</div>',
             unsafe_allow_html=True)
 
 fb = st.columns([1.1, 1.1, 5], vertical_alignment="center")
@@ -86,8 +87,10 @@ def resumen_filtros():
 
 with fb[2]:
     st.markdown(resumen_filtros() + f'<span class="chip" style="border-color:{ACCENT};color:{ACCENT}">{n} estados con ventas</span>', unsafe_allow_html=True)
-if n < 10:
-    st.info(f"Con estos filtros quedan solo {n} estados, así que la comparación entre ellos es poco confiable. Prueba con menos filtros.")
+if n == 0:
+    st.info("Ningún estado tiene ventas con estos filtros. Pulsa Restablecer o quita alguno.")
+elif n < 10:
+    st.info(f"Con estos filtros quedan solo {n} estados: la comparación es poco confiable.")
 
 # ───────────────────────── indicadores ─────────────────────────
 tot_v, tot_g = act.ventas.sum(), act.ganancia.sum()
@@ -125,7 +128,7 @@ st.write("")
 colm, colr = st.columns([1.55, 1], gap="medium")
 with colm:
     with st.container(border=True):
-        st.markdown('<div class="sec">Mapa por estado</div><div class="sec-s">Toca un estado para ver su detalle más abajo</div>', unsafe_allow_html=True)
+        st.markdown('<div class="sec">Mapa por estado</div><div class="sec-s">Toca un estado para ver su detalle</div>', unsafe_allow_html=True)
         st.pills("Métrica", list(METRICAS), default="Ventas", key="met", label_visibility="collapsed")
         st.segmented_control("Colorear", list(MODOS), default="Magnitud", key="modo", format_func=MODOS.get, label_visibility="collapsed")
         mname = pick("met", "Ventas")
@@ -146,16 +149,17 @@ with colm:
             st.session_state.map_last = loc
             st.session_state.sel_state = det.loc[loc, "state_name"] if loc in det.index else "—"
             st.rerun()
-        st.caption("Cinco colores, de menos a más, con la misma cantidad de estados en cada uno. Gris: fuera del filtro o sin ventas. "
-                   "Puerto Rico no se dibuja, pero está en la tabla.")
+        st.caption("Gris: fuera del filtro o sin ventas.")
 
 with colr:
     with st.container(border=True):
         base = d[d.visible]
         st.markdown(f'<div class="sec">Los 10 estados con {TOP[mname]}</div>'
-                    '<div class="sec-s">El color muestra cuántas tiendas tiene el estado</div>', unsafe_allow_html=True)
+                    '<div class="sec-s">Color: presencia de tiendas</div>', unsafe_allow_html=True)
         top = base.sort_values(col, ascending=False).head(10).iloc[::-1]
         fr = go.Figure()
+        if base.empty:
+            st.caption("No hay estados para mostrar con estos filtros.")
         ht_rank = ("<b>%{y}</b><br>" + mname + ": " + ("%{x:,.2f}" if col == "tiendas_x100k" else pre + "%{x:,.0f}")
                    + "<br>Tiendas: %{customdata[0]:,}")
         for g in GRUPOS:
@@ -170,7 +174,8 @@ with colr:
         fr.update_layout(barmode="stack", legend=dict(orientation="h", y=-0.01, yanchor="top", x=0))
         fr.update_yaxes(categoryorder="array", categoryarray=list(top.state_name), gridcolor="rgba(0,0,0,0)", tickfont=dict(color=TEXT, size=12))
         fr.update_xaxes(showgrid=True, showticklabels=False, zeroline=False)
-        st.plotly_chart(fr, theme=None, key="rank", config=CFG, width="stretch")
+        if not base.empty:
+            st.plotly_chart(fr, theme=None, key="rank", config=CFG, width="stretch")
 
 # ───────────────────────── detalle del estado ─────────────────────────
 st.write("")
