@@ -1,0 +1,1790 @@
+state_abbr,anio,product_category,customer_segment,ventas,ganancia,registros
+AL,2022,Furniture,Corporate,65.42,-112.92,1
+AL,2022,Furniture,Home Office,10548.252,-935.6999999999999,5
+AL,2022,Office Supplies,Consumer,362.17,-83.96,1
+AL,2022,Office Supplies,Corporate,20175.48,9373.9615,1
+AL,2022,Office Supplies,Home Office,1667.26,190.53500000000003,5
+AL,2022,Office Supplies,Small Business,519.65,26.36,1
+AL,2022,Technology,Consumer,100582.08850000001,28993.147,5
+AL,2022,Technology,Corporate,9829.76,-11167.65,3
+AL,2022,Technology,Home Office,12619.373999999998,2272.243,5
+AL,2022,Technology,Small Business,3083.04,872.13,1
+AL,2023,Furniture,Consumer,17955.230000000003,2695.63,6
+AL,2023,Furniture,Corporate,3341.5119999999997,-459.56,3
+AL,2023,Furniture,Home Office,19938.872000000003,-583.6600000000003,3
+AL,2023,Furniture,Small Business,983.61,-136.02,2
+AL,2023,Office Supplies,Consumer,2826.1800000000003,755.8905,6
+AL,2023,Office Supplies,Corporate,1593.13,105.6,7
+AL,2023,Office Supplies,Home Office,4613.18,-1147.9795,11
+AL,2023,Office Supplies,Small Business,68.32,-66.72,1
+AL,2023,Technology,Consumer,8528.9635,3297.518,2
+AL,2023,Technology,Corporate,3615.382,27.929999999999982,3
+AL,2023,Technology,Home Office,9905.192,135.98100000000005,3
+AL,2023,Technology,Small Business,391.8755,-38.016,1
+AL,2024,Furniture,Consumer,102.15,-138.51,1
+AL,2024,Furniture,Home Office,827.8,-82.34,2
+AL,2024,Office Supplies,Consumer,11946.99,3241.786,4
+AL,2024,Office Supplies,Corporate,1822.51,-44.98999999999998,6
+AL,2024,Office Supplies,Home Office,1041.3600000000001,209.76000000000002,5
+AL,2024,Technology,Home Office,3089.3500000000004,202.75,2
+AL,2024,Technology,Small Business,1383.919,-433.488,1
+AL,2025,Furniture,Corporate,248.64,-69.27,1
+AL,2025,Furniture,Home Office,237.14,51.46999999999999,2
+AL,2025,Furniture,Small Business,2409.424,50.95,1
+AL,2025,Office Supplies,Consumer,3338.0099999999998,501.54,2
+AL,2025,Office Supplies,Corporate,152.44,-40.76,1
+AL,2025,Office Supplies,Home Office,7997.66,1761.4834999999998,9
+AL,2025,Office Supplies,Small Business,5071.4,1591.268,5
+AL,2025,Technology,Consumer,1528.4865,205.793,2
+AL,2025,Technology,Home Office,26441.546,11771.658,4
+AL,2025,Technology,Small Business,4158.0725,836.145,1
+AR,2022,Furniture,Corporate,6223.78,-220.21,2
+AR,2022,Furniture,Home Office,2636.86,-404.88999999999993,4
+AR,2022,Furniture,Small Business,7332.088,53.79,1
+AR,2022,Office Supplies,Consumer,891.5699999999999,158.06,3
+AR,2022,Office Supplies,Corporate,2993.53,-70.27000000000001,7
+AR,2022,Office Supplies,Home Office,1359.32,117.73250000000002,3
+AR,2022,Technology,Consumer,5246.84,1008.82,2
+AR,2022,Technology,Corporate,13295.5535,3778.153,3
+AR,2022,Technology,Home Office,8688.502499999999,1673.3335,5
+AR,2022,Technology,Small Business,392.77,-146.2,1
+AR,2023,Furniture,Consumer,487.59,-205.29,1
+AR,2023,Furniture,Corporate,14330.3,-3935.5,6
+AR,2023,Furniture,Small Business,1378.72,-640.6,1
+AR,2023,Office Supplies,Consumer,278.27,-51.911,1
+AR,2023,Office Supplies,Corporate,2632.4300000000003,-375.283,7
+AR,2023,Office Supplies,Home Office,3095.34,406.85150000000004,9
+AR,2023,Technology,Corporate,16557.2,4535.5549,7
+AR,2023,Technology,Home Office,3944.52,653.66,3
+AR,2024,Furniture,Corporate,30994.12,7274.4400000000005,3
+AR,2024,Furniture,Home Office,3377.64,-855.1600000000001,4
+AR,2024,Furniture,Small Business,8053.39,1690.75,4
+AR,2024,Office Supplies,Consumer,626.01,48.66799999999999,2
+AR,2024,Office Supplies,Corporate,8125.24,1579.046,8
+AR,2024,Office Supplies,Home Office,1207.61,-315.6275,4
+AR,2024,Office Supplies,Small Business,157.96,3.1,2
+AR,2024,Technology,Corporate,25809.096,6076.272000000001,4
+AR,2024,Technology,Home Office,3488.8645,-758.8892000000001,4
+AR,2024,Technology,Small Business,29300.2605,12942.731,2
+AR,2025,Furniture,Consumer,742.8,265.87,1
+AR,2025,Furniture,Corporate,172.04,143.08,1
+AR,2025,Furniture,Home Office,423.07,126.95,1
+AR,2025,Office Supplies,Consumer,937.8,27.12,1
+AR,2025,Office Supplies,Corporate,2622.2799999999997,-186.0715,7
+AR,2025,Office Supplies,Home Office,2570.02,755.1600000000001,5
+AR,2025,Technology,Consumer,1291.2,-5.6,1
+AR,2025,Technology,Corporate,10719.2775,4583.676,2
+AR,2025,Technology,Home Office,1504.22,118.97,1
+AZ,2022,Furniture,Corporate,18009.07,-73.72000000000008,5
+AZ,2022,Furniture,Home Office,3643.45,1045.79,2
+AZ,2022,Office Supplies,Consumer,240.52,-164.18,1
+AZ,2022,Office Supplies,Corporate,1564.95,12.912500000000009,7
+AZ,2022,Office Supplies,Home Office,3019.75,-1311.2995,9
+AZ,2022,Office Supplies,Small Business,163.43,-5.479999999999997,2
+AZ,2022,Technology,Consumer,9066.4275,482.1169,4
+AZ,2022,Technology,Corporate,4227.2285,1174.3429999999998,2
+AZ,2022,Technology,Home Office,827.5400000000001,-172.06199999999998,2
+AZ,2023,Furniture,Consumer,455.59,98.02,1
+AZ,2023,Furniture,Corporate,337.38,-409.79,1
+AZ,2023,Furniture,Home Office,14797.130000000001,499.31999999999994,3
+AZ,2023,Furniture,Small Business,185.83,58.16,1
+AZ,2023,Office Supplies,Consumer,75.57,28.24,1
+AZ,2023,Office Supplies,Corporate,2960.58,-988.3699999999999,4
+AZ,2023,Office Supplies,Home Office,3619.1400000000003,-932.1200000000001,6
+AZ,2023,Office Supplies,Small Business,116.55,-39.67,1
+AZ,2023,Technology,Consumer,723.3075,216.702,1
+AZ,2023,Technology,Corporate,8643.8475,2646.53,2
+AZ,2023,Technology,Home Office,39137.5845,13816.939,8
+AZ,2023,Technology,Small Business,10785.127,4179.316,2
+AZ,2024,Furniture,Corporate,251.45,90.0,1
+AZ,2024,Furniture,Home Office,10261.25,611.11,1
+AZ,2024,Furniture,Small Business,7497.08,698.67,1
+AZ,2024,Office Supplies,Consumer,1844.8700000000001,636.9445,3
+AZ,2024,Office Supplies,Corporate,3686.67,987.2484999999999,4
+AZ,2024,Office Supplies,Home Office,6119.54,-374.72,5
+AZ,2024,Office Supplies,Small Business,115.34,13.83,1
+AZ,2024,Technology,Consumer,13905.88,6441.18,1
+AZ,2024,Technology,Corporate,10982.4545,2309.393,4
+AZ,2024,Technology,Home Office,312.035,-55.935,1
+AZ,2024,Technology,Small Business,19631.9975,5473.481,3
+AZ,2025,Furniture,Consumer,12884.970000000001,1864.44,2
+AZ,2025,Furniture,Small Business,2844.64,16.47,1
+AZ,2025,Office Supplies,Consumer,2972.65,497.3695,5
+AZ,2025,Office Supplies,Corporate,4930.1,129.7015,12
+AZ,2025,Office Supplies,Home Office,13331.09,-713.5745000000001,13
+AZ,2025,Office Supplies,Small Business,2536.88,539.22,4
+AZ,2025,Technology,Consumer,3672.6705,752.464,2
+AZ,2025,Technology,Corporate,6403.969999999999,-252.25039999999998,2
+AZ,2025,Technology,Home Office,2190.74,141.43,2
+AZ,2025,Technology,Small Business,137.54,-138.84,1
+CA,2022,Furniture,Consumer,43637.294,8193.78,11
+CA,2022,Furniture,Corporate,57177.47,3060.9800000000005,21
+CA,2022,Furniture,Home Office,39890.864,4235.969999999999,9
+CA,2022,Furniture,Small Business,183.22,-100.89,1
+CA,2022,Office Supplies,Consumer,10237.14,-55.435000000000045,25
+CA,2022,Office Supplies,Corporate,31016.02,3054.6255,44
+CA,2022,Office Supplies,Home Office,19146.75,4477.337,19
+CA,2022,Office Supplies,Small Business,18141.27,1371.0055000000002,26
+CA,2022,Technology,Consumer,63405.438500000004,-3931.0736,12
+CA,2022,Technology,Corporate,42121.465,-7620.523400000001,18
+CA,2022,Technology,Home Office,4546.2695,-271.3743,5
+CA,2022,Technology,Small Business,29906.485,11402.269,9
+CA,2023,Furniture,Consumer,15309.196,-2891.21,6
+CA,2023,Furniture,Corporate,25646.114,1201.51,12
+CA,2023,Furniture,Home Office,40470.702,-7397.800000000001,12
+CA,2023,Furniture,Small Business,21141.59,-2143.37,9
+CA,2023,Office Supplies,Consumer,11760.34,1531.48,24
+CA,2023,Office Supplies,Corporate,66236.1,15132.5235,45
+CA,2023,Office Supplies,Home Office,14673.060000000001,2419.226,20
+CA,2023,Office Supplies,Small Business,24100.28,2460.2665,30
+CA,2023,Technology,Consumer,25518.1375,4505.441,8
+CA,2023,Technology,Corporate,45773.116,13462.8241,16
+CA,2023,Technology,Home Office,44075.9415,1054.1780000000003,13
+CA,2023,Technology,Small Business,24287.896,4382.88,9
+CA,2024,Furniture,Consumer,13398.083999999999,-1627.08,6
+CA,2024,Furniture,Corporate,45469.938,1862.6,17
+CA,2024,Furniture,Home Office,41201.736,4670.780000000001,15
+CA,2024,Furniture,Small Business,40006.308,8045.69,8
+CA,2024,Office Supplies,Consumer,23327.350000000002,4089.6715,23
+CA,2024,Office Supplies,Corporate,27136.649999999998,3450.9584999999997,35
+CA,2024,Office Supplies,Home Office,12773.03,-1213.51,25
+CA,2024,Office Supplies,Small Business,4717.38,-618.9110000000001,17
+CA,2024,Technology,Consumer,28526.036,-10548.667,12
+CA,2024,Technology,Corporate,50067.2115,10790.544899999999,13
+CA,2024,Technology,Home Office,18092.203,4171.6559,13
+CA,2024,Technology,Small Business,17028.542999999998,-337.80899999999997,9
+CA,2025,Furniture,Consumer,43262.748,922.5799999999998,10
+CA,2025,Furniture,Corporate,34420.338,-3601.91,14
+CA,2025,Furniture,Home Office,18645.344,-1713.85,9
+CA,2025,Furniture,Small Business,15874.44,473.28999999999996,9
+CA,2025,Office Supplies,Consumer,40708.090000000004,5027.625000000001,20
+CA,2025,Office Supplies,Corporate,43221.24,12371.7215,40
+CA,2025,Office Supplies,Home Office,11717.43,-217.61649999999997,18
+CA,2025,Office Supplies,Small Business,7541.859999999999,201.43600000000004,21
+CA,2025,Technology,Consumer,26784.5755,-12500.1896,9
+CA,2025,Technology,Corporate,58107.753000000004,722.3001000000004,24
+CA,2025,Technology,Home Office,24955.361,3846.4291,6
+CA,2025,Technology,Small Business,6824.4,1553.17,3
+CO,2022,Furniture,Home Office,6927.33,453.9,3
+CO,2022,Furniture,Small Business,46430.91,9896.49,5
+CO,2022,Office Supplies,Consumer,1055.72,-253.1505,5
+CO,2022,Office Supplies,Corporate,593.02,4.869999999999997,4
+CO,2022,Office Supplies,Home Office,11442.84,-1291.175,12
+CO,2022,Office Supplies,Small Business,688.8299999999999,-211.943,3
+CO,2022,Technology,Consumer,1808.6999999999998,-178.62,2
+CO,2022,Technology,Corporate,22588.170000000002,7271.163,4
+CO,2022,Technology,Home Office,25669.4495,-1512.5821999999998,5
+CO,2022,Technology,Small Business,14486.4285,-3344.6589999999997,5
+CO,2023,Furniture,Home Office,10525.66,494.07000000000005,3
+CO,2023,Furniture,Small Business,530.48,229.31,2
+CO,2023,Office Supplies,Consumer,72.18,11.83,1
+CO,2023,Office Supplies,Corporate,1365.74,-72.0325,5
+CO,2023,Office Supplies,Home Office,1990.4299999999998,-42.4615,8
+CO,2023,Office Supplies,Small Business,1387.72,69.78899999999999,8
+CO,2023,Technology,Consumer,13.52,-27.66,1
+CO,2023,Technology,Corporate,1335.188,297.9556,3
+CO,2023,Technology,Home Office,25576.601,-5896.0099,8
+CO,2023,Technology,Small Business,7434.780000000001,-428.40000000000003,2
+CO,2024,Furniture,Consumer,10094.016,1793.06,3
+CO,2024,Furniture,Corporate,13555.06,2436.9700000000003,3
+CO,2024,Furniture,Home Office,2816.66,163.35,4
+CO,2024,Furniture,Small Business,4530.96,-993.35,1
+CO,2024,Office Supplies,Consumer,526.1,-149.16000000000003,2
+CO,2024,Office Supplies,Corporate,1053.09,-231.9595,6
+CO,2024,Office Supplies,Home Office,11136.64,606.809,10
+CO,2024,Office Supplies,Small Business,5755.7,671.3500000000001,9
+CO,2024,Technology,Consumer,460.5895,-171.204,1
+CO,2024,Technology,Corporate,19381.188,1309.6349999999998,4
+CO,2024,Technology,Home Office,4653.693,1131.7160000000001,3
+CO,2024,Technology,Small Business,669.71,166.91,2
+CO,2025,Furniture,Consumer,342.97,-131.63,1
+CO,2025,Furniture,Corporate,11736.71,1426.19,3
+CO,2025,Furniture,Home Office,19.9,15.97,1
+CO,2025,Furniture,Small Business,1635.29,7.92,1
+CO,2025,Office Supplies,Consumer,4056.27,-1162.89,3
+CO,2025,Office Supplies,Corporate,7632.13,1876.3690000000001,6
+CO,2025,Office Supplies,Home Office,6778.01,1760.753,9
+CO,2025,Office Supplies,Small Business,9079.9,-495.12999999999994,4
+CO,2025,Technology,Consumer,2447.1075,856.962,1
+CO,2025,Technology,Corporate,8885.611,1847.318,3
+CO,2025,Technology,Home Office,7573.719499999999,1184.709,4
+CO,2025,Technology,Small Business,6887.5055,994.849,4
+CT,2022,Furniture,Home Office,1386.65,-193.58,1
+CT,2022,Furniture,Small Business,8105.65,-568.66,2
+CT,2022,Office Supplies,Corporate,7981.16,2064.9735,8
+CT,2022,Office Supplies,Home Office,950.32,287.07,3
+CT,2022,Office Supplies,Small Business,1068.25,51.427,4
+CT,2022,Technology,Consumer,200.753,-605.374,1
+CT,2022,Technology,Corporate,2925.78,1041.29,1
+CT,2022,Technology,Home Office,1142.36,72.78,1
+CT,2022,Technology,Small Business,57.03,-31.38,1
+CT,2023,Furniture,Consumer,12241.11,-1031.238366,2
+CT,2023,Furniture,Corporate,930.01,-304.7,2
+CT,2023,Furniture,Home Office,7180.83,487.17,1
+CT,2023,Office Supplies,Consumer,1715.9900000000002,-224.39000000000004,4
+CT,2023,Office Supplies,Corporate,1583.8,444.86400000000003,3
+CT,2023,Office Supplies,Home Office,295.18,-124.75300000000001,2
+CT,2023,Office Supplies,Small Business,1246.15,145.64000000000001,2
+CT,2023,Technology,Consumer,3555.89,74.56699999999998,3
+CT,2023,Technology,Home Office,89.335,-107.096,1
+CT,2023,Technology,Small Business,1559.7755,-247.181,1
+CT,2024,Furniture,Consumer,1887.45,1210.5,2
+CT,2024,Furniture,Corporate,11223.84,1221.73,2
+CT,2024,Office Supplies,Consumer,178.32,-21.16,2
+CT,2024,Office Supplies,Corporate,275.61,31.04,4
+CT,2024,Office Supplies,Small Business,273.03,42.17,2
+CT,2024,Technology,Corporate,5173.833500000001,979.035,2
+CT,2024,Technology,Small Business,303.62,-59.98,1
+CT,2025,Furniture,Consumer,1722.65,-399.67,1
+CT,2025,Furniture,Corporate,618.84,-200.84,1
+CT,2025,Furniture,Small Business,8532.152,-513.79042,1
+CT,2025,Office Supplies,Consumer,1652.78,28.9735,4
+CT,2025,Office Supplies,Corporate,881.05,112.12,4
+CT,2025,Office Supplies,Home Office,4459.68,1764.16,3
+CT,2025,Office Supplies,Small Business,1295.84,303.9765,2
+CT,2025,Technology,Consumer,2654.16,600.93,1
+CT,2025,Technology,Corporate,5050.3045,961.758,3
+CT,2025,Technology,Home Office,885.608,-256.819,2
+CT,2025,Technology,Small Business,1639.2759999999998,-150.4178,2
+DE,2022,Office Supplies,Consumer,477.53,197.76,1
+DE,2022,Technology,Consumer,2690.7515,234.612,1
+DE,2023,Furniture,Consumer,2389.3,589.38,1
+DE,2023,Office Supplies,Consumer,2484.35,381.57849999999996,6
+DE,2023,Technology,Consumer,1826.3165,-525.3391,3
+DE,2024,Furniture,Consumer,128.62,-27.78,1
+DE,2024,Office Supplies,Consumer,424.0,-19.77,1
+DE,2024,Technology,Consumer,504.79,-245.09,1
+FL,2022,Furniture,Consumer,31550.58,6343.14,10
+FL,2022,Furniture,Corporate,40620.32,631.4600000000002,13
+FL,2022,Furniture,Home Office,6201.52,-2063.82,2
+FL,2022,Furniture,Small Business,31082.0,2825.92,9
+FL,2022,Office Supplies,Consumer,5325.5599999999995,68.75050000000005,19
+FL,2022,Office Supplies,Corporate,32718.56,5071.7085,35
+FL,2022,Office Supplies,Home Office,2439.71,-213.8245,9
+FL,2022,Office Supplies,Small Business,7969.04,352.59000000000003,12
+FL,2022,Technology,Consumer,13907.1975,3200.1200000000003,9
+FL,2022,Technology,Corporate,8743.8745,1257.0258000000001,9
+FL,2022,Technology,Home Office,12635.974,-2703.3565,4
+FL,2022,Technology,Small Business,8586.122500000001,1692.8,4
+FL,2023,Furniture,Consumer,10122.42,-399.81,4
+FL,2023,Furniture,Corporate,21510.0,5802.5599999999995,2
+FL,2023,Furniture,Home Office,7989.150000000001,-1542.0499999999997,4
+FL,2023,Furniture,Small Business,9655.01,-1130.12,4
+FL,2023,Office Supplies,Consumer,24605.88,3654.3375,28
+FL,2023,Office Supplies,Corporate,11853.979999999998,992.9470000000001,12
+FL,2023,Office Supplies,Home Office,6634.46,1748.815,9
+FL,2023,Office Supplies,Small Business,6475.26,1321.8105,10
+FL,2023,Technology,Consumer,26763.5685,7810.4942,14
+FL,2023,Technology,Corporate,19702.9975,1847.0185,12
+FL,2023,Technology,Home Office,2851.018,280.96000000000004,4
+FL,2023,Technology,Small Business,4819.76,680.7191,5
+FL,2024,Furniture,Consumer,26799.550000000003,1216.56,8
+FL,2024,Furniture,Corporate,14572.58,-911.32,4
+FL,2024,Furniture,Home Office,20213.62,-739.44,5
+FL,2024,Furniture,Small Business,2394.19,-821.6600000000001,3
+FL,2024,Office Supplies,Consumer,31012.16,6540.0325,28
+FL,2024,Office Supplies,Corporate,11647.42,2182.88,18
+FL,2024,Office Supplies,Home Office,19476.6,2465.2335000000003,13
+FL,2024,Office Supplies,Small Business,4990.78,-359.86000000000007,11
+FL,2024,Technology,Consumer,26124.795499999997,4803.651000000001,12
+FL,2024,Technology,Corporate,17063.7055,170.74400000000003,8
+FL,2024,Technology,Home Office,26166.491,6330.31,6
+FL,2024,Technology,Small Business,5126.757,134.35399999999998,3
+FL,2025,Furniture,Consumer,10526.28,-725.02,5
+FL,2025,Furniture,Corporate,22894.56,2245.94,6
+FL,2025,Furniture,Home Office,16172.8,-1212.58,4
+FL,2025,Furniture,Small Business,10677.37,1079.9099999999999,3
+FL,2025,Office Supplies,Consumer,27587.21,8598.454,22
+FL,2025,Office Supplies,Corporate,14680.340000000002,311.27649999999994,25
+FL,2025,Office Supplies,Home Office,11734.44,1208.923,16
+FL,2025,Office Supplies,Small Business,7354.83,2732.5555,9
+FL,2025,Technology,Consumer,10622.1155,2003.5300000000002,7
+FL,2025,Technology,Corporate,50066.7855,8794.442000000001,7
+FL,2025,Technology,Home Office,4091.1825,-373.72569999999996,4
+FL,2025,Technology,Small Business,30903.408,-633.4362,9
+GA,2022,Furniture,Consumer,2130.22,-584.6,1
+GA,2022,Furniture,Corporate,3991.07,499.1,2
+GA,2022,Furniture,Home Office,15475.792000000001,3122.11,4
+GA,2022,Furniture,Small Business,8236.624,590.13,4
+GA,2022,Office Supplies,Corporate,25308.43,7446.2325,15
+GA,2022,Office Supplies,Home Office,14415.65,5646.345,6
+GA,2022,Office Supplies,Small Business,239.04000000000002,10.560000000000002,2
+GA,2022,Technology,Consumer,3361.7585,394.353,1
+GA,2022,Technology,Corporate,4761.5225,-2310.5252,6
+GA,2022,Technology,Home Office,1841.6,12.95,1
+GA,2022,Technology,Small Business,4861.477,-864.727,3
+GA,2023,Furniture,Consumer,2207.9,579.76,1
+GA,2023,Furniture,Corporate,20942.899999999998,2136.48,9
+GA,2023,Furniture,Home Office,7694.97,1931.16,2
+GA,2023,Furniture,Small Business,6298.042,-812.26,2
+GA,2023,Office Supplies,Consumer,970.99,102.29650000000001,4
+GA,2023,Office Supplies,Corporate,9214.0,-1082.5169999999998,16
+GA,2023,Office Supplies,Home Office,4444.66,-579.52,11
+GA,2023,Office Supplies,Small Business,2407.7200000000003,700.7315,4
+GA,2023,Technology,Consumer,834.2155,-449.416,1
+GA,2023,Technology,Corporate,8144.848,1716.5729999999999,4
+GA,2023,Technology,Home Office,6628.8945,1366.7190000000003,4
+GA,2023,Technology,Small Business,120.751,-71.39,1
+GA,2024,Furniture,Consumer,15475.57,1022.99,2
+GA,2024,Furniture,Corporate,3904.2039999999997,-340.64,3
+GA,2024,Furniture,Home Office,3217.24,51.73,2
+GA,2024,Office Supplies,Consumer,1747.96,-242.59699999999998,4
+GA,2024,Office Supplies,Corporate,2783.55,-130.5845,11
+GA,2024,Office Supplies,Home Office,3519.1,-437.2825,9
+GA,2024,Office Supplies,Small Business,283.46,-297.5235,2
+GA,2024,Technology,Consumer,13369.15,3915.6000000000004,2
+GA,2024,Technology,Corporate,6296.8805,1310.6781999999998,3
+GA,2024,Technology,Small Business,58.63,-40.86,1
+GA,2025,Furniture,Corporate,5301.794,-879.7900000000001,5
+GA,2025,Furniture,Home Office,6758.95,-656.7800000000001,2
+GA,2025,Office Supplies,Consumer,128.27,22.85,1
+GA,2025,Office Supplies,Corporate,3223.3999999999996,-67.957,9
+GA,2025,Office Supplies,Home Office,9219.66,3224.147,5
+GA,2025,Office Supplies,Small Business,250.6,-107.06,1
+GA,2025,Technology,Corporate,68614.4315,17853.688000000002,7
+GA,2025,Technology,Home Office,10288.1615,2643.0582,4
+GA,2025,Technology,Small Business,16877.851000000002,-1230.9184999999998,4
+IA,2022,Furniture,Consumer,447.33,115.21,1
+IA,2022,Furniture,Corporate,9497.42,-2186.1510000000003,5
+IA,2022,Furniture,Home Office,4601.02,-129.53,1
+IA,2022,Office Supplies,Corporate,5230.6,239.9375000000001,15
+IA,2022,Office Supplies,Home Office,1252.24,-277.0675,7
+IA,2022,Office Supplies,Small Business,10079.79,1935.554,8
+IA,2022,Technology,Consumer,2186.897,-88.85,2
+IA,2022,Technology,Corporate,11393.6695,2276.222,4
+IA,2022,Technology,Home Office,1119.954,-81.81299999999999,2
+IA,2022,Technology,Small Business,1025.695,-667.884,2
+IA,2023,Furniture,Consumer,2848.5699999999997,-539.35,4
+IA,2023,Furniture,Corporate,16762.79,2742.4,6
+IA,2023,Furniture,Home Office,8016.72,559.52,3
+IA,2023,Office Supplies,Consumer,1715.33,45.332,4
+IA,2023,Office Supplies,Corporate,6782.05,1103.1675,10
+IA,2023,Office Supplies,Home Office,17347.38,2604.8335,9
+IA,2023,Technology,Consumer,6131.0115000000005,1213.1799999999998,2
+IA,2023,Technology,Corporate,6196.197999999999,1616.312,3
+IA,2023,Technology,Home Office,30895.794500000004,1586.484,5
+IA,2023,Technology,Small Business,162.25,-43.21,1
+IA,2024,Furniture,Corporate,3847.14,-1173.692,2
+IA,2024,Furniture,Home Office,1437.26,571.32,2
+IA,2024,Office Supplies,Consumer,7418.34,400.27,9
+IA,2024,Office Supplies,Corporate,11055.63,3302.438,9
+IA,2024,Office Supplies,Home Office,342.51,4.353500000000002,3
+IA,2024,Office Supplies,Small Business,1911.15,309.09000000000003,2
+IA,2024,Technology,Consumer,2352.24,206.54000000000002,2
+IA,2024,Technology,Corporate,2277.048,-115.47400000000002,2
+IA,2024,Technology,Home Office,4845.1695,1244.29,3
+IA,2024,Technology,Small Business,1970.6599999999999,763.96,2
+IA,2025,Furniture,Corporate,152.84,38.02,1
+IA,2025,Furniture,Home Office,5861.353999999999,-1394.676,4
+IA,2025,Office Supplies,Consumer,356.4,-17.006,2
+IA,2025,Office Supplies,Corporate,1181.22,-252.95300000000003,8
+IA,2025,Office Supplies,Home Office,769.81,-141.053,4
+IA,2025,Office Supplies,Small Business,57.24,-14.1,1
+IA,2025,Technology,Consumer,1014.87,319.52,1
+IA,2025,Technology,Corporate,7146.009,1098.9370000000001,4
+IA,2025,Technology,Home Office,1538.8655,-186.329,1
+ID,2022,Furniture,Consumer,4252.89,969.42,1
+ID,2022,Furniture,Corporate,16049.630000000001,2529.46,3
+ID,2022,Furniture,Small Business,215.24,49.76,1
+ID,2022,Office Supplies,Consumer,1233.33,396.81,4
+ID,2022,Office Supplies,Corporate,4383.41,301.68499999999995,7
+ID,2022,Office Supplies,Home Office,180.39,-8.11,1
+ID,2022,Technology,Consumer,4513.7699999999995,1012.6699999999998,3
+ID,2022,Technology,Corporate,12376.126,3378.253,2
+ID,2022,Technology,Home Office,3231.564,1166.094,1
+ID,2022,Technology,Small Business,1888.3515,371.738,2
+ID,2023,Furniture,Consumer,3969.43,-796.51,1
+ID,2023,Furniture,Corporate,4750.84,-2467.34,4
+ID,2023,Furniture,Small Business,2812.16,-1452.81,2
+ID,2023,Office Supplies,Consumer,6581.53,1944.618,6
+ID,2023,Office Supplies,Corporate,2617.02,115.984,8
+ID,2023,Office Supplies,Home Office,3051.2200000000003,899.1039999999999,3
+ID,2023,Office Supplies,Small Business,2961.54,1236.55,3
+ID,2023,Technology,Consumer,26305.616500000004,-8819.7627,3
+ID,2023,Technology,Corporate,1969.23,-1.2100000000000364,2
+ID,2023,Technology,Small Business,5740.32,1285.74,1
+ID,2024,Furniture,Consumer,13694.536,1659.58,4
+ID,2024,Furniture,Corporate,7533.04,479.51,2
+ID,2024,Furniture,Small Business,1134.2,-351.51,1
+ID,2024,Office Supplies,Consumer,536.52,-324.23,3
+ID,2024,Office Supplies,Corporate,2697.66,-60.630000000000024,9
+ID,2024,Office Supplies,Small Business,11609.43,4670.0445,2
+ID,2024,Technology,Corporate,8472.51,1782.07,2
+ID,2024,Technology,Home Office,2443.342,590.319,1
+ID,2024,Technology,Small Business,4289.8005,766.249,3
+ID,2025,Furniture,Corporate,12948.9,-601.03,4
+ID,2025,Furniture,Small Business,4812.13,-911.73,2
+ID,2025,Office Supplies,Consumer,917.06,336.7575,2
+ID,2025,Office Supplies,Corporate,109.52,-73.347,1
+ID,2025,Office Supplies,Home Office,5792.42,1381.3944999999999,6
+ID,2025,Office Supplies,Small Business,2925.87,-256.1655,6
+ID,2025,Technology,Corporate,3276.0785,397.017,2
+ID,2025,Technology,Small Business,25317.5985,3407.777,6
+IL,2022,Furniture,Consumer,1404.22,202.87,1
+IL,2022,Furniture,Corporate,29386.796,-551.29,8
+IL,2022,Furniture,Home Office,29781.38,-11000.811,4
+IL,2022,Furniture,Small Business,1756.92,-326.63,5
+IL,2022,Office Supplies,Consumer,1493.87,230.79199999999997,3
+IL,2022,Office Supplies,Corporate,19939.28,-1946.078,22
+IL,2022,Office Supplies,Home Office,26406.62,1985.7325,17
+IL,2022,Office Supplies,Small Business,30009.23,8865.123500000002,14
+IL,2022,Technology,Consumer,29547.633,10062.148000000001,4
+IL,2022,Technology,Corporate,29130.9895,5705.39,12
+IL,2022,Technology,Home Office,11275.5305,2242.3687999999997,6
+IL,2022,Technology,Small Business,11165.547,4608.01,4
+IL,2023,Furniture,Consumer,19694.1,1788.61,4
+IL,2023,Furniture,Corporate,46304.576,1867.2090000000003,15
+IL,2023,Furniture,Home Office,10601.02,1296.02,5
+IL,2023,Furniture,Small Business,1810.67,-541.87,1
+IL,2023,Office Supplies,Consumer,6615.889999999999,727.3254999999999,13
+IL,2023,Office Supplies,Corporate,14710.25,2665.138,37
+IL,2023,Office Supplies,Home Office,11013.83,2512.07,11
+IL,2023,Office Supplies,Small Business,17433.93,597.3955000000001,21
+IL,2023,Technology,Consumer,7852.8865,2163.132,2
+IL,2023,Technology,Corporate,41682.918,5339.1013,15
+IL,2023,Technology,Home Office,26955.4355,7721.603999999999,9
+IL,2023,Technology,Small Business,27584.3445,1856.08,7
+IL,2024,Furniture,Consumer,3598.5299999999997,681.49,2
+IL,2024,Furniture,Corporate,56422.07,4744.195,18
+IL,2024,Furniture,Home Office,27652.739999999998,-1645.16,11
+IL,2024,Furniture,Small Business,46161.842000000004,11172.36,8
+IL,2024,Office Supplies,Consumer,1067.62,-386.8295,7
+IL,2024,Office Supplies,Corporate,36941.49,-328.87199999999984,30
+IL,2024,Office Supplies,Home Office,14547.14,374.1094999999999,21
+IL,2024,Office Supplies,Small Business,25717.9,9750.583,19
+IL,2024,Technology,Consumer,999.226,381.168,1
+IL,2024,Technology,Corporate,64163.806500000006,16415.212,14
+IL,2024,Technology,Home Office,19963.9245,-764.0998999999998,8
+IL,2024,Technology,Small Business,2974.0185,120.2741,4
+IL,2025,Furniture,Consumer,10283.810000000001,-858.666,3
+IL,2025,Furniture,Corporate,39074.37,-856.515,14
+IL,2025,Furniture,Home Office,23191.434,5138.359,6
+IL,2025,Furniture,Small Business,7895.2,2228.94,2
+IL,2025,Office Supplies,Consumer,10926.210000000001,414.04749999999996,5
+IL,2025,Office Supplies,Corporate,32092.68,9381.411999999998,32
+IL,2025,Office Supplies,Home Office,4578.12,797.543,9
+IL,2025,Office Supplies,Small Business,13623.13,779.5369999999999,13
+IL,2025,Technology,Consumer,2731.155,-282.844,4
+IL,2025,Technology,Corporate,47927.147000000004,512.2754000000007,21
+IL,2025,Technology,Home Office,11824.809,3193.196,5
+IL,2025,Technology,Small Business,1411.05,-499.1373,3
+IN,2022,Furniture,Consumer,19004.98,-585.472,3
+IN,2022,Furniture,Corporate,13309.86,-700.77,7
+IN,2022,Furniture,Small Business,12613.060000000001,327.47531000000004,3
+IN,2022,Office Supplies,Consumer,3127.3,174.67950000000002,10
+IN,2022,Office Supplies,Corporate,6109.2,-1421.0690000000002,18
+IN,2022,Office Supplies,Home Office,918.74,-77.616,3
+IN,2022,Office Supplies,Small Business,2758.73,544.85,6
+IN,2022,Technology,Consumer,2898.51,556.9938,3
+IN,2022,Technology,Corporate,50082.8965,518.6079999999994,10
+IN,2022,Technology,Home Office,2503.86,-172.4775,1
+IN,2022,Technology,Small Business,4980.87,656.5799999999999,2
+IN,2023,Furniture,Consumer,6466.650000000001,-38.86800000000005,2
+IN,2023,Furniture,Corporate,25804.28,-2003.58,10
+IN,2023,Furniture,Home Office,12450.48,3030.16,1
+IN,2023,Furniture,Small Business,684.66,35.09,1
+IN,2023,Office Supplies,Consumer,11567.31,4508.7,6
+IN,2023,Office Supplies,Corporate,12575.24,-501.22400000000005,18
+IN,2023,Office Supplies,Home Office,410.78999999999996,-12.635,3
+IN,2023,Office Supplies,Small Business,13623.49,2716.512,8
+IN,2023,Technology,Consumer,7575.7405,408.30400000000003,3
+IN,2023,Technology,Corporate,30953.299499999997,1667.1009999999999,8
+IN,2023,Technology,Home Office,2788.6295,516.217,2
+IN,2023,Technology,Small Business,2563.0365,89.793,2
+IN,2024,Furniture,Consumer,1648.33,-210.14,1
+IN,2024,Furniture,Corporate,22234.758,767.1379999999999,14
+IN,2024,Furniture,Home Office,6166.96,1689.6299999999999,2
+IN,2024,Furniture,Small Business,906.02,-382.38,1
+IN,2024,Office Supplies,Consumer,6143.14,-356.585,2
+IN,2024,Office Supplies,Corporate,12251.39,1502.7935,19
+IN,2024,Office Supplies,Home Office,16703.53,3589.3115000000003,6
+IN,2024,Office Supplies,Small Business,352.71000000000004,-192.44600000000003,2
+IN,2024,Technology,Consumer,932.892,458.982,1
+IN,2024,Technology,Corporate,13638.4305,-228.8598,6
+IN,2024,Technology,Home Office,883.37,51.3,1
+IN,2024,Technology,Small Business,1856.9695,176.868,1
+IN,2025,Furniture,Consumer,3025.34,300.40000000000003,4
+IN,2025,Furniture,Corporate,26289.04,4922.0,7
+IN,2025,Furniture,Home Office,14729.36,3277.57,1
+IN,2025,Furniture,Small Business,30084.365999999998,-368.8410000000001,2
+IN,2025,Office Supplies,Consumer,355.01,8.037500000000009,3
+IN,2025,Office Supplies,Corporate,16530.67,1409.5420000000004,12
+IN,2025,Office Supplies,Home Office,3681.91,928.8299999999999,5
+IN,2025,Technology,Consumer,1799.6115,557.595,1
+IN,2025,Technology,Corporate,27972.734999999997,3540.3687999999997,14
+IN,2025,Technology,Home Office,5471.7225,914.6800000000001,4
+IN,2025,Technology,Small Business,7240.5975,1325.763,2
+KS,2022,Furniture,Consumer,7071.38,-74.10000000000002,2
+KS,2022,Furniture,Corporate,30331.7,-860.635,3
+KS,2022,Furniture,Home Office,1865.94,116.1,1
+KS,2022,Furniture,Small Business,4259.51,-1025.23,3
+KS,2022,Office Supplies,Consumer,136.41,-99.34,1
+KS,2022,Office Supplies,Corporate,2901.3399999999997,322.24,4
+KS,2022,Office Supplies,Small Business,8320.449999999999,1089.9565,6
+KS,2022,Technology,Consumer,132.36,-98.35,1
+KS,2022,Technology,Corporate,28503.1785,-5378.941999999999,6
+KS,2022,Technology,Home Office,3127.7960000000003,223.683,2
+KS,2022,Technology,Small Business,12427.118999999999,1573.83,3
+KS,2023,Furniture,Corporate,3379.01,-801.09,1
+KS,2023,Furniture,Small Business,3496.29,21.210000000000008,2
+KS,2023,Office Supplies,Consumer,152.28,-154.813,1
+KS,2023,Office Supplies,Corporate,6511.38,594.17,8
+KS,2023,Office Supplies,Home Office,3692.97,810.2265,7
+KS,2023,Office Supplies,Small Business,2335.51,312.94000000000005,6
+KS,2023,Technology,Corporate,12.2,-33.93,1
+KS,2023,Technology,Home Office,31485.5495,-459.8190000000001,3
+KS,2023,Technology,Small Business,12241.0835,2590.3590000000004,7
+KS,2024,Furniture,Consumer,390.2,45.0,1
+KS,2024,Furniture,Corporate,24893.46,1443.94,5
+KS,2024,Furniture,Small Business,10278.79,1512.07,1
+KS,2024,Office Supplies,Consumer,5023.08,1535.544,2
+KS,2024,Office Supplies,Corporate,924.62,-109.67750000000001,6
+KS,2024,Office Supplies,Small Business,1046.3,63.375,5
+KS,2024,Technology,Corporate,4684.876,-51.16699999999997,3
+KS,2024,Technology,Home Office,57.5,-83.18,1
+KS,2025,Furniture,Consumer,7753.61,1037.12,3
+KS,2025,Furniture,Corporate,2197.8999999999996,204.16,2
+KS,2025,Furniture,Home Office,2395.3900000000003,-214.02,2
+KS,2025,Furniture,Small Business,3232.052,-1079.596,2
+KS,2025,Office Supplies,Consumer,47.93,15.82,1
+KS,2025,Office Supplies,Corporate,6071.860000000001,445.405,7
+KS,2025,Office Supplies,Home Office,2039.9399999999998,-692.48,5
+KS,2025,Office Supplies,Small Business,5714.49,1565.163,7
+KS,2025,Technology,Corporate,4997.0575,228.447,4
+KS,2025,Technology,Home Office,12629.4545,2076.021,6
+KS,2025,Technology,Small Business,1099.01,18.020000000000003,2
+KY,2022,Furniture,Corporate,18661.492,1215.4,7
+KY,2022,Office Supplies,Corporate,5035.38,-187.70550000000011,8
+KY,2022,Office Supplies,Home Office,597.5799999999999,-42.099999999999994,5
+KY,2022,Technology,Consumer,401.14,-131.03,1
+KY,2022,Technology,Corporate,19813.2915,5742.366,3
+KY,2022,Technology,Home Office,4287.5785000000005,20.702999999999975,3
+KY,2022,Technology,Small Business,6944.092,1820.952,1
+KY,2023,Furniture,Corporate,800.0,-210.3,1
+KY,2023,Furniture,Home Office,9107.27,2463.36,1
+KY,2023,Office Supplies,Corporate,2504.43,-107.59349999999996,7
+KY,2023,Office Supplies,Home Office,571.1,-91.05,4
+KY,2023,Technology,Consumer,3448.4500000000003,1127.29,2
+KY,2023,Technology,Corporate,2593.0254999999997,945.525,2
+KY,2023,Technology,Home Office,924.1115,-287.991,1
+KY,2024,Furniture,Corporate,8252.392,1853.19,1
+KY,2024,Furniture,Home Office,551.09,196.54000000000002,2
+KY,2024,Office Supplies,Corporate,3261.59,82.91000000000003,7
+KY,2024,Office Supplies,Home Office,453.53,-60.75,2
+KY,2024,Office Supplies,Small Business,1558.18,417.62,1
+KY,2024,Technology,Corporate,22687.149999999998,8389.75,2
+KY,2024,Technology,Home Office,1194.666,109.63799999999999,2
+KY,2025,Furniture,Home Office,5238.192,-503.77,1
+KY,2025,Office Supplies,Corporate,3883.04,190.94,3
+KY,2025,Office Supplies,Home Office,16462.64,-283.47200000000004,8
+KY,2025,Technology,Corporate,6067.91,1261.54,2
+KY,2025,Technology,Home Office,7865.1965,1902.009,6
+LA,2022,Furniture,Consumer,13117.323999999999,-45.600000000000065,3
+LA,2022,Office Supplies,Consumer,269.86,-16.708,2
+LA,2022,Office Supplies,Corporate,2241.5,-97.27750000000002,9
+LA,2022,Office Supplies,Home Office,8257.97,2908.9975,4
+LA,2022,Office Supplies,Small Business,204.10999999999999,-8.358,2
+LA,2022,Technology,Consumer,1526.67,118.82,1
+LA,2022,Technology,Corporate,28881.890000000003,14203.96,2
+LA,2023,Furniture,Consumer,225.37,77.53,1
+LA,2023,Furniture,Corporate,875.52,5.71,1
+LA,2023,Office Supplies,Consumer,4318.75,13.032500000000049,6
+LA,2023,Office Supplies,Corporate,1217.06,-467.43,5
+LA,2023,Office Supplies,Small Business,153.03,-82.19,2
+LA,2023,Technology,Corporate,7891.1195,1519.9969999999998,4
+LA,2024,Furniture,Consumer,914.45,-248.54999999999998,2
+LA,2024,Furniture,Small Business,4982.944,693.69,1
+LA,2024,Office Supplies,Consumer,2745.82,743.22,2
+LA,2024,Office Supplies,Corporate,7074.400000000001,2288.0365,6
+LA,2024,Office Supplies,Home Office,343.69,-196.82999999999998,2
+LA,2024,Office Supplies,Small Business,1866.12,400.69,1
+LA,2024,Technology,Consumer,448.3665,-748.407,1
+LA,2024,Technology,Corporate,29609.63,11647.59,2
+LA,2024,Technology,Small Business,11039.75,2148.97,1
+LA,2025,Furniture,Consumer,6730.07,-1134.61,1
+LA,2025,Furniture,Corporate,6623.2,1001.53,2
+LA,2025,Furniture,Home Office,1111.008,-146.29,1
+LA,2025,Furniture,Small Business,1339.024,-211.51,1
+LA,2025,Office Supplies,Consumer,135.88,-66.02,1
+LA,2025,Office Supplies,Corporate,3883.07,163.76,12
+LA,2025,Office Supplies,Home Office,53.79,11.55,1
+LA,2025,Office Supplies,Small Business,418.93,82.25,1
+LA,2025,Technology,Consumer,9272.669999999998,1449.48,2
+LA,2025,Technology,Corporate,15371.287,3514.0640000000003,6
+LA,2025,Technology,Home Office,614.14,-735.27,1
+MA,2022,Furniture,Corporate,26.5,20.12,1
+MA,2022,Furniture,Small Business,6085.81,-370.21000000000004,3
+MA,2022,Office Supplies,Consumer,3114.69,-677.387,4
+MA,2022,Office Supplies,Corporate,817.25,-404.59000000000003,4
+MA,2022,Office Supplies,Home Office,2517.4900000000002,44.61349999999999,6
+MA,2022,Office Supplies,Small Business,4788.15,1108.83,9
+MA,2022,Technology,Consumer,4243.145,671.651,3
+MA,2022,Technology,Corporate,773.8965,50.062,2
+MA,2022,Technology,Small Business,7866.700000000001,932.722,3
+MA,2023,Furniture,Consumer,1554.21,114.45,1
+MA,2023,Furniture,Corporate,6014.13,1095.07,3
+MA,2023,Furniture,Small Business,6160.7300000000005,-5.679300000000012,2
+MA,2023,Office Supplies,Consumer,3048.57,-203.19650000000001,8
+MA,2023,Office Supplies,Corporate,8511.75,1429.49,6
+MA,2023,Office Supplies,Home Office,255.20000000000002,-152.53,2
+MA,2023,Office Supplies,Small Business,5349.570000000001,1260.37,5
+MA,2023,Technology,Consumer,12927.9,2295.966,3
+MA,2023,Technology,Corporate,6813.93,358.19,1
+MA,2023,Technology,Home Office,284.6735,-247.236,1
+MA,2023,Technology,Small Business,35485.548,8935.8831,9
+MA,2024,Furniture,Consumer,4211.0,-270.573732,1
+MA,2024,Furniture,Corporate,363.57,33.98895,1
+MA,2024,Furniture,Home Office,26622.55,3146.2155,1
+MA,2024,Furniture,Small Business,327.08,270.65000000000003,2
+MA,2024,Office Supplies,Consumer,342.27,-17.68,1
+MA,2024,Office Supplies,Corporate,1597.12,-163.29250000000002,11
+MA,2024,Office Supplies,Home Office,465.9,79.34,1
+MA,2024,Office Supplies,Small Business,1294.48,118.616,10
+MA,2024,Technology,Consumer,368.06,-163.3501,2
+MA,2024,Technology,Corporate,12028.5455,3201.246,2
+MA,2024,Technology,Small Business,522.9285,-285.59299999999996,2
+MA,2025,Furniture,Consumer,3028.86,-2595.6502,1
+MA,2025,Furniture,Corporate,15068.27,-1217.2715,6
+MA,2025,Furniture,Small Business,285.91,-104.99,1
+MA,2025,Office Supplies,Consumer,16571.18,5049.521,4
+MA,2025,Office Supplies,Corporate,20228.079999999998,2768.1285,9
+MA,2025,Office Supplies,Home Office,2563.14,-234.676,5
+MA,2025,Office Supplies,Small Business,3694.11,-818.78,6
+MA,2025,Technology,Consumer,36.23,-24.87,1
+MA,2025,Technology,Corporate,7849.86,3865.88,2
+MA,2025,Technology,Home Office,3408.3234999999995,639.619,2
+MA,2025,Technology,Small Business,4533.193499999999,779.775,3
+MD,2022,Furniture,Consumer,20634.68,3176.8599999999997,3
+MD,2022,Furniture,Corporate,4247.3,-200.34815,2
+MD,2022,Furniture,Home Office,3996.7299999999996,-2910.1712,4
+MD,2022,Office Supplies,Consumer,3249.4500000000003,346.33000000000004,7
+MD,2022,Office Supplies,Corporate,2534.36,593.3609999999999,5
+MD,2022,Office Supplies,Home Office,7128.52,979.6175000000001,7
+MD,2022,Technology,Consumer,2178.0905,-861.366,3
+MD,2022,Technology,Corporate,1311.311,-194.38,3
+MD,2022,Technology,Home Office,5612.08,628.95,2
+MD,2022,Technology,Small Business,2930.8815,908.607,2
+MD,2023,Furniture,Consumer,24788.06,2899.911794,3
+MD,2023,Furniture,Corporate,2851.17,-868.88,1
+MD,2023,Furniture,Home Office,28897.8,-1082.042166,4
+MD,2023,Office Supplies,Consumer,2516.5899999999997,-389.125,10
+MD,2023,Office Supplies,Corporate,2786.17,-1286.619,5
+MD,2023,Office Supplies,Home Office,4914.02,359.41400000000004,11
+MD,2023,Office Supplies,Small Business,1133.0,286.86600000000004,3
+MD,2023,Technology,Consumer,4212.9405,-117.1189,4
+MD,2023,Technology,Home Office,9498.5085,2330.4900000000002,4
+MD,2023,Technology,Small Business,1260.2015,-522.995,1
+MD,2024,Furniture,Consumer,27816.15,1751.538155,5
+MD,2024,Furniture,Corporate,3643.97,-387.7352,2
+MD,2024,Furniture,Home Office,8687.759999999998,-760.9548,3
+MD,2024,Furniture,Small Business,9316.560000000001,2039.9508500000002,4
+MD,2024,Office Supplies,Consumer,14453.32,1155.9065,16
+MD,2024,Office Supplies,Corporate,4473.16,469.7795,4
+MD,2024,Office Supplies,Home Office,6365.720000000001,413.815,8
+MD,2024,Office Supplies,Small Business,785.3,-72.62,2
+MD,2024,Technology,Consumer,3522.62,-101.6414,3
+MD,2024,Technology,Corporate,552.87,-64.82,1
+MD,2024,Technology,Home Office,14122.836,3126.4460000000004,6
+MD,2024,Technology,Small Business,5051.7895,627.378,3
+MD,2025,Furniture,Consumer,26153.15,-1564.690723,4
+MD,2025,Furniture,Corporate,27437.77,6763.062875,4
+MD,2025,Furniture,Home Office,29720.239999999998,6172.79,4
+MD,2025,Furniture,Small Business,809.77,83.48,1
+MD,2025,Office Supplies,Consumer,926.85,382.942,1
+MD,2025,Office Supplies,Corporate,655.19,-252.9435,3
+MD,2025,Office Supplies,Home Office,9503.38,2320.03,9
+MD,2025,Office Supplies,Small Business,469.74,15.609499999999999,2
+MD,2025,Technology,Consumer,3762.164,2.4869999999999948,3
+MD,2025,Technology,Corporate,4968.5,1041.28,1
+MD,2025,Technology,Home Office,3071.35,-922.27,3
+MD,2025,Technology,Small Business,4506.2595,1585.5600000000002,2
+ME,2022,Furniture,Consumer,15395.22,-1174.1399999999999,3
+ME,2022,Furniture,Corporate,21562.92,-1448.5716000000002,4
+ME,2022,Furniture,Home Office,8044.992,-2286.0982059999997,2
+ME,2022,Furniture,Small Business,1620.94,-969.048366,1
+ME,2022,Office Supplies,Consumer,2257.89,1078.93,2
+ME,2022,Office Supplies,Corporate,189.69,-96.7165,5
+ME,2022,Office Supplies,Home Office,1445.8899999999999,199.72600000000003,3
+ME,2022,Office Supplies,Small Business,2756.08,-352.79999999999995,4
+ME,2022,Technology,Consumer,1097.73,-119.8,2
+ME,2022,Technology,Corporate,2448.0765,-124.265,3
+ME,2022,Technology,Home Office,25355.088,8599.33,2
+ME,2022,Technology,Small Business,568.7435,143.793,1
+ME,2023,Furniture,Consumer,26942.85,3012.43,5
+ME,2023,Furniture,Corporate,10472.088,-881.61216,2
+ME,2023,Furniture,Small Business,8140.84,639.28,3
+ME,2023,Office Supplies,Consumer,1352.69,-62.69,4
+ME,2023,Office Supplies,Corporate,1136.27,13.286000000000001,3
+ME,2023,Office Supplies,Home Office,600.95,-388.66999999999996,4
+ME,2023,Office Supplies,Small Business,4064.77,297.2595,6
+ME,2023,Technology,Consumer,2047.442,-59.08589999999998,2
+ME,2023,Technology,Corporate,1263.9075,-250.296,2
+ME,2023,Technology,Home Office,1886.6685,44.565,2
+ME,2023,Technology,Small Business,6584.0335,1815.946,4
+ME,2024,Furniture,Consumer,2069.29,-345.630143,2
+ME,2024,Furniture,Corporate,6774.67,-162.050143,3
+ME,2024,Furniture,Home Office,22.74,-13.59,1
+ME,2024,Furniture,Small Business,15052.16,1815.5,2
+ME,2024,Office Supplies,Consumer,697.1500000000001,-55.82000000000001,2
+ME,2024,Office Supplies,Corporate,354.68,-139.9145,4
+ME,2024,Office Supplies,Home Office,723.54,164.611,3
+ME,2024,Office Supplies,Small Business,3194.3,703.7139999999999,8
+ME,2024,Technology,Consumer,5549.79,1300.8,1
+ME,2024,Technology,Corporate,1327.5105,181.61799999999997,3
+ME,2024,Technology,Home Office,7142.669,1617.813,2
+ME,2024,Technology,Small Business,1316.87,204.7,1
+ME,2025,Furniture,Consumer,8247.004,-1026.935195,2
+ME,2025,Furniture,Corporate,4547.9,-768.14,1
+ME,2025,Furniture,Home Office,8009.742,589.2046010000001,2
+ME,2025,Furniture,Small Business,2398.9,656.95,1
+ME,2025,Office Supplies,Consumer,2226.5,803.6455,2
+ME,2025,Office Supplies,Corporate,1470.8899999999999,194.38949999999997,4
+ME,2025,Office Supplies,Home Office,2935.21,373.44,3
+ME,2025,Office Supplies,Small Business,7871.429999999999,985.26,4
+ME,2025,Technology,Consumer,1028.075,-342.32,2
+ME,2025,Technology,Corporate,2327.4215,-433.989,3
+ME,2025,Technology,Small Business,3392.6925,825.25,3
+MI,2022,Furniture,Consumer,20718.24,-2220.58777,8
+MI,2022,Furniture,Corporate,15231.96,741.133,7
+MI,2022,Furniture,Home Office,11823.11,2683.034,4
+MI,2022,Furniture,Small Business,1187.12,-127.3,1
+MI,2022,Office Supplies,Consumer,9324.68,-279.1255,17
+MI,2022,Office Supplies,Corporate,3308.6,373.9815,14
+MI,2022,Office Supplies,Home Office,2864.21,839.82,6
+MI,2022,Office Supplies,Small Business,7496.09,304.7365,4
+MI,2022,Technology,Consumer,9215.815,1939.0504,5
+MI,2022,Technology,Corporate,6053.1805,1225.236,6
+MI,2022,Technology,Home Office,29480.8485,4535.3172,6
+MI,2023,Furniture,Consumer,173.44,-172.4,1
+MI,2023,Furniture,Corporate,8699.45,-2328.47,12
+MI,2023,Furniture,Home Office,34966.659999999996,-1662.8129999999994,7
+MI,2023,Furniture,Small Business,5205.83,-818.766,1
+MI,2023,Office Supplies,Consumer,1304.44,-98.64100000000002,6
+MI,2023,Office Supplies,Corporate,2692.24,255.24400000000003,10
+MI,2023,Office Supplies,Home Office,3758.91,1757.54,3
+MI,2023,Office Supplies,Small Business,233.39,-197.39,1
+MI,2023,Technology,Consumer,1528.89,139.36,2
+MI,2023,Technology,Corporate,41604.3365,12298.527999999998,12
+MI,2023,Technology,Home Office,12640.083,2297.078,7
+MI,2023,Technology,Small Business,2780.936,583.2760000000001,2
+MI,2024,Furniture,Consumer,4477.64,-1150.872,5
+MI,2024,Furniture,Corporate,6574.33,-1693.09,3
+MI,2024,Furniture,Home Office,7536.0199999999995,-1232.536,4
+MI,2024,Furniture,Small Business,14069.6,2507.19,3
+MI,2024,Office Supplies,Consumer,10420.6,1270.4475,7
+MI,2024,Office Supplies,Corporate,6676.89,253.73950000000002,16
+MI,2024,Office Supplies,Home Office,2067.99,-1003.1300000000001,5
+MI,2024,Office Supplies,Small Business,1018.36,-157.4035,6
+MI,2024,Technology,Consumer,30063.269999999997,296.46,3
+MI,2024,Technology,Corporate,13498.529999999999,3089.2848000000004,7
+MI,2024,Technology,Home Office,3357.1189999999997,379.308,3
+MI,2024,Technology,Small Business,21687.903,6487.4334,5
+MI,2025,Furniture,Consumer,10540.560000000001,280.90000000000003,5
+MI,2025,Furniture,Corporate,19523.22,-908.7399999999999,10
+MI,2025,Furniture,Home Office,2052.82,-870.61,1
+MI,2025,Furniture,Small Business,1374.62,354.9,3
+MI,2025,Office Supplies,Consumer,1127.79,-45.160000000000004,6
+MI,2025,Office Supplies,Corporate,51466.28,12919.9175,26
+MI,2025,Office Supplies,Home Office,1552.76,-244.201,6
+MI,2025,Office Supplies,Small Business,1794.54,-1611.11,5
+MI,2025,Technology,Consumer,8527.923999999999,1184.661,5
+MI,2025,Technology,Corporate,15620.8735,2937.081,6
+MI,2025,Technology,Home Office,5210.827,-436.007,7
+MI,2025,Technology,Small Business,2637.884,534.321,2
+MN,2022,Furniture,Consumer,23031.03,-1161.617,5
+MN,2022,Furniture,Corporate,17372.019999999997,-4677.3009999999995,6
+MN,2022,Furniture,Home Office,37175.880000000005,7928.77,5
+MN,2022,Furniture,Small Business,4447.83,760.63,3
+MN,2022,Office Supplies,Consumer,3389.4700000000003,474.6985,6
+MN,2022,Office Supplies,Corporate,14664.86,1113.7900000000002,9
+MN,2022,Office Supplies,Home Office,7118.549999999999,1014.164,16
+MN,2022,Office Supplies,Small Business,216.03,-106.31,4
+MN,2022,Technology,Consumer,7486.09,-2561.3235,1
+MN,2022,Technology,Corporate,10410.008,2246.496,5
+MN,2022,Technology,Home Office,11391.8565,472.24080000000004,4
+MN,2022,Technology,Small Business,1725.0325,206.352,1
+MN,2023,Furniture,Consumer,1798.8899999999999,-64.62299999999999,3
+MN,2023,Furniture,Corporate,2299.1899999999996,-1282.708,3
+MN,2023,Furniture,Small Business,191.55,7.17,1
+MN,2023,Office Supplies,Consumer,2788.04,-849.18,1
+MN,2023,Office Supplies,Corporate,15012.11,-1781.287,17
+MN,2023,Office Supplies,Home Office,2021.62,-118.29050000000002,4
+MN,2023,Office Supplies,Small Business,3691.39,512.601,5
+MN,2023,Technology,Consumer,5023.14,203.051,3
+MN,2023,Technology,Corporate,12672.4755,2231.77,7
+MN,2023,Technology,Home Office,44830.574,4676.237,6
+MN,2023,Technology,Small Business,16204.3735,5479.315,3
+MN,2024,Furniture,Consumer,7443.26,165.14999999999998,3
+MN,2024,Furniture,Corporate,16490.92,658.0320000000002,6
+MN,2024,Furniture,Home Office,9852.73,-3290.8199999999997,4
+MN,2024,Furniture,Small Business,651.9,-74.51,1
+MN,2024,Office Supplies,Consumer,2778.26,893.77,5
+MN,2024,Office Supplies,Corporate,3191.4,-236.07400000000004,12
+MN,2024,Office Supplies,Home Office,1390.44,382.17949999999996,3
+MN,2024,Office Supplies,Small Business,17143.16,2693.2740000000003,6
+MN,2024,Technology,Consumer,127.74,-5.57,1
+MN,2024,Technology,Corporate,49603.205,15499.545000000002,8
+MN,2024,Technology,Home Office,24301.076,8788.608,4
+MN,2024,Technology,Small Business,1307.88,206.86,1
+MN,2025,Furniture,Consumer,13122.808,3793.562,2
+MN,2025,Furniture,Corporate,24934.066,-1521.229,8
+MN,2025,Furniture,Home Office,14624.69,-3715.191,3
+MN,2025,Furniture,Small Business,6039.1,-345.92,1
+MN,2025,Office Supplies,Consumer,2509.16,-648.385,7
+MN,2025,Office Supplies,Corporate,10412.710000000001,1987.73,17
+MN,2025,Office Supplies,Home Office,3983.98,678.4505,8
+MN,2025,Office Supplies,Small Business,6840.61,-156.5215,8
+MN,2025,Technology,Consumer,2285.084,806.193,3
+MN,2025,Technology,Corporate,15800.101,-1658.1999999999998,6
+MN,2025,Technology,Home Office,10213.619999999999,2204.139,4
+MO,2022,Furniture,Consumer,3344.11,588.54,1
+MO,2022,Furniture,Corporate,1578.2900000000002,626.11,2
+MO,2022,Furniture,Home Office,3986.854,-89.08000000000003,3
+MO,2022,Furniture,Small Business,84.01,-34.12,1
+MO,2022,Office Supplies,Consumer,100.50999999999999,-33.3155,2
+MO,2022,Office Supplies,Corporate,13166.83,3798.8935,12
+MO,2022,Office Supplies,Home Office,1469.44,-147.77,2
+MO,2022,Office Supplies,Small Business,8831.16,-227.579,3
+MO,2022,Technology,Consumer,1797.582,-43.591999999999985,2
+MO,2022,Technology,Corporate,7187.14,677.1700000000001,4
+MO,2022,Technology,Home Office,1616.81,-236.88,2
+MO,2022,Technology,Small Business,69.66,-51.42,1
+MO,2023,Furniture,Consumer,1957.04,-675.147,2
+MO,2023,Furniture,Corporate,22091.329999999998,1774.5100000000002,6
+MO,2023,Furniture,Home Office,690.88,119.25,1
+MO,2023,Furniture,Small Business,12992.68,-894.4470000000001,7
+MO,2023,Office Supplies,Consumer,2029.08,34.91300000000001,4
+MO,2023,Office Supplies,Corporate,8461.32,1955.0385,6
+MO,2023,Office Supplies,Home Office,9794.41,1469.3825,10
+MO,2023,Office Supplies,Small Business,16757.899999999998,1802.0500000000002,11
+MO,2023,Technology,Consumer,1049.0445,-625.295,2
+MO,2023,Technology,Corporate,12571.63,5455.96,1
+MO,2023,Technology,Home Office,230.72,-68.76,1
+MO,2023,Technology,Small Business,1546.54,-3586.281,2
+MO,2024,Furniture,Consumer,12.74,-11.39,1
+MO,2024,Furniture,Corporate,22304.44,-7969.8240000000005,3
+MO,2024,Furniture,Home Office,1168.28,126.07,1
+MO,2024,Furniture,Small Business,108.73,-22.21,1
+MO,2024,Office Supplies,Consumer,199.75,-5.1875,3
+MO,2024,Office Supplies,Corporate,3550.07,833.3824999999999,7
+MO,2024,Office Supplies,Home Office,8774.46,570.8235,9
+MO,2024,Office Supplies,Small Business,207.48000000000002,42.07,2
+MO,2024,Technology,Consumer,240.63,-117.92,1
+MO,2024,Technology,Corporate,8777.935,1757.239,4
+MO,2024,Technology,Home Office,2580.04,60.10000000000002,2
+MO,2024,Technology,Small Business,1530.0915,336.432,2
+MO,2025,Furniture,Corporate,9843.11,-384.6,1
+MO,2025,Office Supplies,Consumer,1656.49,323.0195,3
+MO,2025,Office Supplies,Corporate,9372.470000000001,1563.1635,14
+MO,2025,Office Supplies,Home Office,12286.25,4599.11,4
+MO,2025,Office Supplies,Small Business,1250.18,-410.362,4
+MO,2025,Technology,Consumer,4525.7605,766.8299999999999,2
+MO,2025,Technology,Corporate,29432.4,10791.464899999999,6
+MO,2025,Technology,Home Office,1375.3765,592.218,1
+MO,2025,Technology,Small Business,4109.3634999999995,199.58640000000003,2
+MS,2022,Furniture,Consumer,6605.17,-798.85,3
+MS,2022,Furniture,Home Office,201.06,-80.86,1
+MS,2022,Furniture,Small Business,2170.61,-62.29,1
+MS,2022,Office Supplies,Consumer,6685.99,1352.8005,4
+MS,2022,Office Supplies,Corporate,1799.7599999999998,365.16999999999996,3
+MS,2022,Office Supplies,Home Office,1063.63,-81.22,5
+MS,2022,Office Supplies,Small Business,1444.69,-59.56,3
+MS,2022,Technology,Corporate,987.3175,368.559,1
+MS,2022,Technology,Home Office,9768.3,2466.5699999999997,4
+MS,2023,Furniture,Home Office,555.68,-336.3,1
+MS,2023,Furniture,Small Business,9041.26,-383.03,1
+MS,2023,Office Supplies,Consumer,7688.07,636.86,2
+MS,2023,Office Supplies,Corporate,161.72,-121.18,1
+MS,2023,Office Supplies,Home Office,16219.33,4645.82,5
+MS,2023,Office Supplies,Small Business,402.86,112.35,3
+MS,2023,Technology,Consumer,182.89,-99.3,1
+MS,2023,Technology,Corporate,1541.56,333.881,2
+MS,2023,Technology,Home Office,196.07,-77.66,1
+MS,2023,Technology,Small Business,1848.63,219.24,3
+MS,2024,Office Supplies,Consumer,393.41,-289.72,3
+MS,2024,Office Supplies,Corporate,477.57,-189.1475,2
+MS,2024,Office Supplies,Home Office,658.52,193.70100000000002,3
+MS,2024,Office Supplies,Small Business,459.26,-54.12,1
+MS,2024,Technology,Consumer,4745.739,303.302,3
+MS,2024,Technology,Corporate,98.82,-68.66,1
+MS,2024,Technology,Home Office,7571.715,1561.068,2
+MS,2024,Technology,Small Business,2373.5175,362.74199999999996,3
+MS,2025,Furniture,Home Office,6500.07,-1077.22,2
+MS,2025,Office Supplies,Corporate,162.57,75.8,1
+MS,2025,Office Supplies,Home Office,1197.73,-1834.547,4
+MS,2025,Office Supplies,Small Business,261.47,5.380500000000001,3
+MS,2025,Technology,Home Office,2853.292,402.06600000000003,3
+MS,2025,Technology,Small Business,1305.254,-600.618,2
+MT,2022,Furniture,Home Office,355.55,-166.74,1
+MT,2022,Furniture,Small Business,11979.84,-26.00999999999999,2
+MT,2022,Office Supplies,Home Office,103.5,-73.071,1
+MT,2022,Office Supplies,Small Business,369.77,-32.97,2
+MT,2022,Technology,Corporate,714.46,-268.65,1
+MT,2022,Technology,Home Office,19707.2,-12557.9976,1
+MT,2022,Technology,Small Business,1777.4,-203.2499,2
+MT,2023,Office Supplies,Consumer,517.98,-85.32,1
+MT,2023,Office Supplies,Corporate,752.4300000000001,-90.7,2
+MT,2023,Office Supplies,Home Office,493.53,69.19,2
+MT,2023,Office Supplies,Small Business,1312.75,-62.22,3
+MT,2023,Technology,Corporate,7319.85,611.43,1
+MT,2024,Furniture,Consumer,4680.89,693.01,1
+MT,2024,Furniture,Corporate,166.17,-22.74,1
+MT,2024,Office Supplies,Home Office,2602.71,505.192,5
+MT,2024,Office Supplies,Small Business,1973.8200000000002,245.05299999999997,4
+MT,2024,Technology,Consumer,2414.9945,624.708,1
+MT,2024,Technology,Home Office,139.08,-120.04,1
+MT,2024,Technology,Small Business,730.33,110.77,1
+MT,2025,Furniture,Consumer,883.23,-404.36,1
+MT,2025,Furniture,Corporate,123.67,-34.17,1
+MT,2025,Furniture,Home Office,1676.46,-527.61,2
+MT,2025,Furniture,Small Business,4917.69,126.31,1
+MT,2025,Office Supplies,Corporate,3267.28,810.66,3
+MT,2025,Office Supplies,Home Office,904.52,4.919999999999998,3
+MT,2025,Office Supplies,Small Business,416.8,223.38,1
+MT,2025,Technology,Consumer,1678.051,244.83800000000002,2
+MT,2025,Technology,Corporate,4092.0275,1279.188,2
+NC,2022,Furniture,Consumer,3571.84,403.81,1
+NC,2022,Furniture,Corporate,20574.514,646.72,4
+NC,2022,Furniture,Home Office,5294.48,1521.31,1
+NC,2022,Furniture,Small Business,1801.95,-182.07,1
+NC,2022,Office Supplies,Consumer,1313.87,117.85000000000001,2
+NC,2022,Office Supplies,Corporate,4578.2699999999995,458.072,12
+NC,2022,Office Supplies,Home Office,7361.67,453.972,11
+NC,2022,Office Supplies,Small Business,16949.44,7858.08,1
+NC,2022,Technology,Consumer,12356.666,2707.3819999999996,3
+NC,2022,Technology,Corporate,26384.121,7927.066,10
+NC,2022,Technology,Home Office,3491.111,596.843,3
+NC,2023,Furniture,Consumer,885.1100000000001,136.14,2
+NC,2023,Furniture,Corporate,4098.12,-455.86,2
+NC,2023,Furniture,Home Office,812.21,-128.02,1
+NC,2023,Office Supplies,Consumer,220.35000000000002,-207.81199999999998,3
+NC,2023,Office Supplies,Corporate,14888.23,2433.0275,18
+NC,2023,Office Supplies,Home Office,2912.52,-203.07649999999998,9
+NC,2023,Office Supplies,Small Business,3887.86,1170.99,2
+NC,2023,Technology,Consumer,116.314,-300.85,1
+NC,2023,Technology,Corporate,7850.32,2688.79,4
+NC,2023,Technology,Home Office,4030.0029999999997,599.748,2
+NC,2023,Technology,Small Business,3417.3399999999997,682.8480000000001,2
+NC,2024,Furniture,Consumer,1364.46,-1301.42,2
+NC,2024,Furniture,Corporate,8211.85,-447.81000000000006,2
+NC,2024,Furniture,Home Office,6862.570000000001,1812.2099999999998,3
+NC,2024,Furniture,Small Business,5643.49,-1857.06,1
+NC,2024,Office Supplies,Consumer,1248.3999999999999,-233.257,4
+NC,2024,Office Supplies,Corporate,3840.11,-629.4580000000001,9
+NC,2024,Office Supplies,Home Office,5596.59,-121.03899999999999,16
+NC,2024,Office Supplies,Small Business,914.8100000000001,225.9595,2
+NC,2024,Technology,Consumer,14386.5295,3629.7949999999996,3
+NC,2024,Technology,Corporate,14696.9205,-11345.706999999999,11
+NC,2024,Technology,Home Office,4914.8095,755.66,5
+NC,2024,Technology,Small Business,5869.828,1048.071,2
+NC,2025,Furniture,Corporate,16216.840000000002,712.5600000000002,5
+NC,2025,Furniture,Home Office,7664.52,1379.1399999999999,4
+NC,2025,Furniture,Small Business,1152.63,389.4,1
+NC,2025,Office Supplies,Consumer,156.82,-37.62,1
+NC,2025,Office Supplies,Corporate,17187.66,219.56550000000007,22
+NC,2025,Office Supplies,Home Office,2115.87,-316.36350000000004,9
+NC,2025,Office Supplies,Small Business,2164.34,-925.239,3
+NC,2025,Technology,Consumer,4488.2635,750.546,1
+NC,2025,Technology,Corporate,60392.884,7646.2761,9
+NC,2025,Technology,Small Business,3872.634,667.332,1
+ND,2022,Furniture,Home Office,243.51,-159.86,1
+ND,2022,Office Supplies,Corporate,1284.0,337.3215,4
+ND,2022,Office Supplies,Home Office,12234.18,3362.12,5
+ND,2023,Furniture,Corporate,295.45,-4.36,1
+ND,2023,Furniture,Home Office,6982.87,875.55,1
+ND,2023,Office Supplies,Home Office,9768.46,1821.1599999999999,5
+ND,2023,Technology,Home Office,213.75,-188.77,1
+ND,2024,Furniture,Home Office,8189.8,1975.2800000000002,3
+ND,2024,Office Supplies,Home Office,445.27000000000004,-69.298,4
+ND,2024,Technology,Home Office,6477.459,1836.459,1
+ND,2025,Office Supplies,Corporate,201.22,37.08,2
+ND,2025,Office Supplies,Home Office,795.76,-5.365000000000009,3
+ND,2025,Technology,Consumer,230.185,-146.477,2
+ND,2025,Technology,Corporate,796.08,30.29,1
+NE,2022,Furniture,Corporate,9021.83,1285.4299999999998,3
+NE,2022,Furniture,Small Business,9341.119999999999,-1507.7600000000002,3
+NE,2022,Office Supplies,Corporate,765.98,-167.5025,5
+NE,2022,Office Supplies,Home Office,24954.58,7311.946999999999,3
+NE,2022,Office Supplies,Small Business,1322.5600000000002,356.599,3
+NE,2022,Technology,Corporate,2073.524,-40.221000000000004,2
+NE,2022,Technology,Home Office,1637.457,118.152,1
+NE,2022,Technology,Small Business,1495.184,211.086,1
+NE,2023,Furniture,Corporate,1667.48,255.23000000000002,4
+NE,2023,Furniture,Home Office,4904.07,738.0699999999999,2
+NE,2023,Office Supplies,Corporate,9292.33,2418.6580000000004,9
+NE,2023,Office Supplies,Home Office,108.21,-50.02,1
+NE,2023,Office Supplies,Small Business,819.0699999999999,-232.3,3
+NE,2023,Technology,Corporate,9805.609499999999,2107.676,7
+NE,2024,Furniture,Corporate,9499.3,618.36,1
+NE,2024,Furniture,Home Office,1183.25,-465.02,2
+NE,2024,Furniture,Small Business,73.44,-53.784,1
+NE,2024,Office Supplies,Corporate,3128.31,-615.2900000000001,3
+NE,2024,Office Supplies,Home Office,59.76,-33.11,1
+NE,2024,Office Supplies,Small Business,10101.03,760.8800000000001,7
+NE,2024,Technology,Corporate,3375.3075,562.131,1
+NE,2024,Technology,Home Office,849.031,-133.309,1
+NE,2024,Technology,Small Business,2544.985,-113.058,1
+NE,2025,Furniture,Corporate,4481.39,253.59,2
+NE,2025,Furniture,Small Business,388.15,-44.21,1
+NE,2025,Office Supplies,Consumer,251.11,10.0385,1
+NE,2025,Office Supplies,Corporate,483.64,28.39,1
+NE,2025,Office Supplies,Small Business,1822.44,302.57300000000004,4
+NE,2025,Technology,Corporate,116.82,-42.05,1
+NE,2025,Technology,Home Office,728.025,19.998,1
+NE,2025,Technology,Small Business,36.31,-74.45,1
+NH,2022,Furniture,Consumer,14488.25,2688.63,2
+NH,2022,Furniture,Home Office,4201.08,1162.76,1
+NH,2022,Office Supplies,Consumer,150.33,-47.88,1
+NH,2022,Office Supplies,Corporate,5782.24,1316.9075,4
+NH,2022,Office Supplies,Home Office,355.34,-190.46,2
+NH,2022,Office Supplies,Small Business,43.72,2.12,1
+NH,2022,Technology,Home Office,1003.71,-22.82,1
+NH,2023,Furniture,Consumer,7384.54,-2301.5278,1
+NH,2023,Furniture,Home Office,4108.17,-505.984479,1
+NH,2023,Furniture,Small Business,2328.62,45.54,1
+NH,2023,Office Supplies,Consumer,30.35,5.02,1
+NH,2023,Office Supplies,Home Office,7739.570000000001,3132.2619999999997,2
+NH,2023,Office Supplies,Small Business,2353.55,-346.31050000000005,4
+NH,2023,Technology,Consumer,1504.97,-0.31,1
+NH,2023,Technology,Corporate,4401.0875,849.78,2
+NH,2023,Technology,Home Office,211.44,-75.81,1
+NH,2024,Furniture,Corporate,3878.6800000000003,-1697.72,2
+NH,2024,Furniture,Home Office,1410.93,-317.48,1
+NH,2024,Furniture,Small Business,1971.56,-15.29,1
+NH,2024,Office Supplies,Consumer,84.47,7.9815,1
+NH,2024,Office Supplies,Corporate,369.78999999999996,68.5,3
+NH,2024,Office Supplies,Home Office,349.04,31.59,2
+NH,2024,Office Supplies,Small Business,3397.9700000000003,-1286.4415,4
+NH,2025,Furniture,Consumer,1008.872,-505.984479,1
+NH,2025,Furniture,Corporate,455.93,83.51,1
+NH,2025,Office Supplies,Corporate,7801.570000000001,450.50249999999994,6
+NH,2025,Office Supplies,Home Office,127.22,48.580000000000005,2
+NH,2025,Office Supplies,Small Business,274.76,-54.57000000000001,2
+NH,2025,Technology,Corporate,5008.761,1601.64,1
+NH,2025,Technology,Home Office,13382.01,2852.94,1
+NJ,2022,Furniture,Consumer,1227.0700000000002,-375.53,2
+NJ,2022,Furniture,Corporate,2065.84,-670.51,3
+NJ,2022,Furniture,Home Office,10209.03,-1338.69,3
+NJ,2022,Furniture,Small Business,8532.06,-424.19000000000005,4
+NJ,2022,Office Supplies,Consumer,5868.02,1631.9155,4
+NJ,2022,Office Supplies,Corporate,3679.3199999999997,620.6205000000001,9
+NJ,2022,Office Supplies,Home Office,1121.12,-10.020000000000003,5
+NJ,2022,Office Supplies,Small Business,785.41,104.53,4
+NJ,2022,Technology,Consumer,1085.61,-33.32,1
+NJ,2022,Technology,Corporate,11662.710500000001,1884.1766000000002,3
+NJ,2022,Technology,Small Business,2135.02,-2603.3125,2
+NJ,2023,Furniture,Consumer,3091.77,-1036.78,3
+NJ,2023,Furniture,Corporate,9225.65,1656.46215,1
+NJ,2023,Furniture,Small Business,8831.756000000001,-2437.178206,4
+NJ,2023,Office Supplies,Consumer,1518.48,-93.51999999999998,5
+NJ,2023,Office Supplies,Corporate,15694.340000000002,4622.94,7
+NJ,2023,Office Supplies,Home Office,2057.5499999999997,186.5745,3
+NJ,2023,Office Supplies,Small Business,5303.95,324.9085,10
+NJ,2023,Technology,Consumer,18069.374,5953.683300000001,5
+NJ,2023,Technology,Corporate,20697.8245,9005.288,2
+NJ,2023,Technology,Small Business,6862.928,437.66,4
+NJ,2024,Furniture,Consumer,5374.314,-253.66288200000002,3
+NJ,2024,Furniture,Corporate,13369.784,-1428.304306,2
+NJ,2024,Furniture,Home Office,6897.2080000000005,-936.8337550000001,2
+NJ,2024,Furniture,Small Business,154.43,-133.77,1
+NJ,2024,Office Supplies,Consumer,6917.28,1660.48,2
+NJ,2024,Office Supplies,Corporate,4117.24,131.60999999999996,11
+NJ,2024,Office Supplies,Home Office,3430.6499999999996,676.3509999999999,5
+NJ,2024,Office Supplies,Small Business,3876.1,-743.202,7
+NJ,2024,Technology,Consumer,3502.136,405.107,2
+NJ,2024,Technology,Corporate,25347.676499999998,5444.86,6
+NJ,2024,Technology,Small Business,8821.8845,1489.462,5
+NJ,2025,Furniture,Consumer,13367.82,-774.890688,1
+NJ,2025,Furniture,Corporate,34608.71,-9302.612479,4
+NJ,2025,Furniture,Home Office,2784.57,847.06,1
+NJ,2025,Furniture,Small Business,5564.37,228.83999999999997,3
+NJ,2025,Office Supplies,Consumer,12786.699999999999,77.93,2
+NJ,2025,Office Supplies,Corporate,9803.28,2380.288,9
+NJ,2025,Office Supplies,Home Office,2558.3599999999997,226.84000000000003,6
+NJ,2025,Office Supplies,Small Business,3945.9100000000003,-398.6995,11
+NJ,2025,Technology,Consumer,5634.3525,1185.408,1
+NJ,2025,Technology,Corporate,10902.8265,845.6800000000001,4
+NJ,2025,Technology,Home Office,4743.642,115.57400000000001,5
+NM,2022,Furniture,Consumer,216.95,-88.82,1
+NM,2022,Furniture,Small Business,9815.59,-673.29,2
+NM,2022,Office Supplies,Consumer,136.54000000000002,11.41,2
+NM,2022,Office Supplies,Corporate,221.05,-66.378,1
+NM,2022,Office Supplies,Home Office,69.6,6.46,1
+NM,2022,Office Supplies,Small Business,2221.2,-1127.22,1
+NM,2022,Technology,Home Office,3355.8635,802.187,3
+NM,2022,Technology,Small Business,360.24,-53.82,1
+NM,2023,Furniture,Corporate,266.64,-36.76,1
+NM,2023,Furniture,Small Business,24946.57,8512.730000000001,2
+NM,2023,Office Supplies,Consumer,9488.06,2824.79,2
+NM,2023,Office Supplies,Corporate,743.58,-92.94649999999999,4
+NM,2023,Office Supplies,Home Office,1649.12,615.3575,2
+NM,2023,Office Supplies,Small Business,2763.7599999999998,167.94000000000005,9
+NM,2023,Technology,Home Office,139.61,-92.04,1
+NM,2023,Technology,Small Business,11597.3485,2685.408,6
+NM,2024,Furniture,Consumer,381.79,73.73,1
+NM,2024,Furniture,Corporate,5425.0,-353.72,2
+NM,2024,Furniture,Home Office,6641.55,-840.2,2
+NM,2024,Office Supplies,Consumer,201.72,-81.61,1
+NM,2024,Office Supplies,Home Office,138.95,9.63,1
+NM,2024,Office Supplies,Small Business,5314.71,1426.6499999999999,4
+NM,2024,Technology,Consumer,1529.3115,-491.26,1
+NM,2024,Technology,Home Office,5678.5525,1727.775,1
+NM,2024,Technology,Small Business,23221.159,5005.572,2
+NM,2025,Furniture,Consumer,20359.760000000002,3563.7999999999993,2
+NM,2025,Furniture,Corporate,4473.17,-97.58,4
+NM,2025,Furniture,Home Office,5343.56,-1279.1,3
+NM,2025,Furniture,Small Business,430.41,-1.55,1
+NM,2025,Office Supplies,Consumer,700.14,13.913,2
+NM,2025,Office Supplies,Corporate,1033.3400000000001,-115.91649999999998,4
+NM,2025,Office Supplies,Home Office,187.10999999999999,-80.88300000000001,2
+NM,2025,Office Supplies,Small Business,1318.57,42.184000000000005,8
+NM,2025,Technology,Home Office,1024.165,-105.699,1
+NM,2025,Technology,Small Business,7594.3205,2475.6,3
+NV,2022,Furniture,Consumer,14990.119999999999,2974.29,2
+NV,2022,Furniture,Home Office,93.73,51.14,1
+NV,2022,Office Supplies,Consumer,737.25,-199.134,1
+NV,2022,Office Supplies,Corporate,1995.06,189.25,3
+NV,2022,Office Supplies,Home Office,566.89,-272.625,2
+NV,2022,Technology,Consumer,675.019,-192.65519999999998,2
+NV,2022,Technology,Corporate,1273.3175,45.57499999999996,3
+NV,2023,Furniture,Corporate,3753.72,-556.25,1
+NV,2023,Furniture,Home Office,3645.45,-765.5,1
+NV,2023,Office Supplies,Consumer,434.73,-12.2,1
+NV,2023,Office Supplies,Corporate,2126.72,150.04,1
+NV,2023,Office Supplies,Home Office,3256.96,404.4395,3
+NV,2023,Technology,Corporate,2170.06,667.84,2
+NV,2024,Furniture,Consumer,132.23,22.25,1
+NV,2024,Office Supplies,Consumer,741.2900000000001,142.44,2
+NV,2024,Office Supplies,Corporate,260.13,-133.98,1
+NV,2024,Office Supplies,Home Office,211.42,-113.52,1
+NV,2024,Technology,Consumer,8191.611500000001,1822.392,3
+NV,2024,Technology,Corporate,1132.8665,318.85,2
+NV,2025,Office Supplies,Consumer,2343.87,-1433.828,3
+NV,2025,Office Supplies,Corporate,2772.25,706.21,5
+NV,2025,Office Supplies,Home Office,558.66,161.81,2
+NY,2022,Furniture,Consumer,7844.599999999999,1292.9299999999998,3
+NY,2022,Furniture,Corporate,9586.23,-375.97769999999997,3
+NY,2022,Furniture,Home Office,9035.266,2420.215521,3
+NY,2022,Furniture,Small Business,5516.072,82.50273199999998,5
+NY,2022,Office Supplies,Consumer,3249.04,365.1839999999999,10
+NY,2022,Office Supplies,Corporate,13594.150000000001,3717.18,14
+NY,2022,Office Supplies,Home Office,4263.89,-230.23799999999997,16
+NY,2022,Office Supplies,Small Business,38098.26,9384.361499999999,20
+NY,2022,Technology,Consumer,14978.014,4105.798,4
+NY,2022,Technology,Corporate,35674.133499999996,9977.1205,6
+NY,2022,Technology,Home Office,57347.630000000005,-230.9599999999998,3
+NY,2022,Technology,Small Business,42916.4505,10892.714,11
+NY,2023,Furniture,Consumer,1919.21,-463.36,3
+NY,2023,Furniture,Corporate,40138.77,7391.611217000001,9
+NY,2023,Furniture,Home Office,23908.506,-2695.595666,7
+NY,2023,Furniture,Small Business,26449.27,-1280.374479,7
+NY,2023,Office Supplies,Consumer,3455.65,280.3,9
+NY,2023,Office Supplies,Corporate,14522.0,925.2615000000002,19
+NY,2023,Office Supplies,Home Office,8701.09,-481.68699999999995,7
+NY,2023,Office Supplies,Small Business,3665.17,346.1205,12
+NY,2023,Technology,Consumer,3459.335,-6.788999999999998,3
+NY,2023,Technology,Corporate,16745.0195,-397.21289999999993,11
+NY,2023,Technology,Home Office,19598.22,4935.96,5
+NY,2023,Technology,Small Business,2902.3375,-255.15840000000003,4
+NY,2024,Furniture,Corporate,16997.63,-512.8025200000001,5
+NY,2024,Furniture,Home Office,34086.246,-2178.54392,5
+NY,2024,Furniture,Small Business,7702.45,546.47,3
+NY,2024,Office Supplies,Consumer,7279.849999999999,-664.3399999999999,4
+NY,2024,Office Supplies,Corporate,2787.7200000000003,-2681.982,9
+NY,2024,Office Supplies,Home Office,5994.37,-725.236,18
+NY,2024,Office Supplies,Small Business,1869.02,-465.424,11
+NY,2024,Technology,Consumer,10277.519,2328.6220000000003,4
+NY,2024,Technology,Corporate,20681.3075,4608.3617,10
+NY,2024,Technology,Home Office,12287.3495,4053.377,2
+NY,2024,Technology,Small Business,7511.6275000000005,1773.8890000000001,3
+NY,2025,Furniture,Consumer,3682.05,223.6849,4
+NY,2025,Furniture,Corporate,11221.99,-1369.401,4
+NY,2025,Furniture,Home Office,5707.37,-1479.8633,6
+NY,2025,Furniture,Small Business,16446.36,269.0689500000001,10
+NY,2025,Office Supplies,Consumer,33762.8,8073.8685,12
+NY,2025,Office Supplies,Corporate,18340.99,4751.332,26
+NY,2025,Office Supplies,Home Office,12284.77,415.99,11
+NY,2025,Office Supplies,Small Business,5735.51,111.77099999999996,14
+NY,2025,Technology,Consumer,8036.715999999999,1293.5970000000002,4
+NY,2025,Technology,Corporate,18576.7265,3404.5339999999997,5
+NY,2025,Technology,Home Office,20917.3445,4461.436,5
+NY,2025,Technology,Small Business,49138.159499999994,10457.64,3
+OH,2022,Furniture,Consumer,22941.77,1588.208763,7
+OH,2022,Furniture,Corporate,25988.510000000002,-370.9538769999999,10
+OH,2022,Furniture,Home Office,8765.720000000001,1283.5143,5
+OH,2022,Furniture,Small Business,10934.422,-2475.82997,5
+OH,2022,Office Supplies,Consumer,30863.399999999998,9442.67,15
+OH,2022,Office Supplies,Corporate,57712.35,18208.532,21
+OH,2022,Office Supplies,Home Office,23848.55,8547.198499999999,12
+OH,2022,Office Supplies,Small Business,11554.539999999999,1288.86,13
+OH,2022,Technology,Consumer,5077.504499999999,759.851,5
+OH,2022,Technology,Corporate,11996.2915,1881.516,6
+OH,2022,Technology,Home Office,8997.488,-330.6959999999999,7
+OH,2022,Technology,Small Business,7782.845499999999,861.444,3
+OH,2023,Furniture,Consumer,13185.490000000002,-1107.8816729999999,5
+OH,2023,Furniture,Corporate,19674.262000000002,1485.6624169999998,5
+OH,2023,Furniture,Home Office,35215.130000000005,5439.200184,6
+OH,2023,Furniture,Small Business,9450.692000000001,-1429.4542820000001,5
+OH,2023,Office Supplies,Consumer,14277.31,1418.1064999999999,13
+OH,2023,Office Supplies,Corporate,21321.17,2335.1569999999997,20
+OH,2023,Office Supplies,Home Office,10488.460000000001,226.67999999999995,11
+OH,2023,Office Supplies,Small Business,2488.08,-374.25199999999995,12
+OH,2023,Technology,Consumer,13763.9735,2499.357,6
+OH,2023,Technology,Corporate,12780.696,1954.803,8
+OH,2023,Technology,Home Office,7019.7155,-3.882000000000005,4
+OH,2023,Technology,Small Business,1706.2525,-246.014,4
+OH,2024,Furniture,Consumer,15514.669999999998,845.9096049999999,4
+OH,2024,Furniture,Corporate,14584.03,-1153.441066,7
+OH,2024,Furniture,Home Office,18433.682,-1544.740021,4
+OH,2024,Furniture,Small Business,3436.9,-398.11,1
+OH,2024,Office Supplies,Consumer,5730.56,-1501.8380000000002,11
+OH,2024,Office Supplies,Corporate,7646.44,176.61800000000002,27
+OH,2024,Office Supplies,Home Office,7828.46,2674.6955,6
+OH,2024,Office Supplies,Small Business,26402.18,6693.3814999999995,10
+OH,2024,Technology,Consumer,10450.050000000001,396.80400000000003,9
+OH,2024,Technology,Corporate,9890.957999999999,1081.4189,10
+OH,2024,Technology,Home Office,10164.0315,2963.754,3
+OH,2024,Technology,Small Business,13671.94,5711.96,1
+OH,2025,Furniture,Consumer,13780.442,-2193.6877320000003,3
+OH,2025,Furniture,Corporate,11888.784,-1513.526616,6
+OH,2025,Furniture,Home Office,10604.96,336.34999999999997,3
+OH,2025,Furniture,Small Business,44884.026,3064.767441,5
+OH,2025,Office Supplies,Consumer,653.56,-7.579999999999984,5
+OH,2025,Office Supplies,Corporate,22604.489999999998,6178.2345,20
+OH,2025,Office Supplies,Home Office,29589.1,5581.841,20
+OH,2025,Office Supplies,Small Business,11583.84,3884.991,6
+OH,2025,Technology,Consumer,16794.6835,3026.588,6
+OH,2025,Technology,Corporate,8901.603500000001,1261.8074000000001,6
+OH,2025,Technology,Home Office,15478.489,-2593.5314999999996,11
+OH,2025,Technology,Small Business,11073.646999999999,2761.011,4
+OK,2022,Furniture,Consumer,302.91,-186.129,1
+OK,2022,Furniture,Corporate,185.15,10.2,1
+OK,2022,Furniture,Home Office,256.77,173.89,1
+OK,2022,Furniture,Small Business,13159.539999999999,3755.8999999999996,2
+OK,2022,Office Supplies,Consumer,802.5400000000001,-200.456,3
+OK,2022,Office Supplies,Corporate,2233.6,-301.70899999999995,5
+OK,2022,Office Supplies,Home Office,126.36,-78.33,3
+OK,2022,Technology,Consumer,842.6135,-208.428,1
+OK,2022,Technology,Corporate,3209.38,934.46,2
+OK,2022,Technology,Home Office,4691.278,885.4247,3
+OK,2022,Technology,Small Business,5521.297,942.686,2
+OK,2023,Furniture,Consumer,2079.62,68.02000000000001,2
+OK,2023,Furniture,Corporate,19203.89,1000.058,4
+OK,2023,Furniture,Home Office,189.88,-160.45,2
+OK,2023,Office Supplies,Consumer,481.43999999999994,28.92,3
+OK,2023,Office Supplies,Corporate,4499.92,952.0300000000001,8
+OK,2023,Office Supplies,Home Office,274.66999999999996,-240.82999999999998,2
+OK,2023,Office Supplies,Small Business,2882.58,-443.82,3
+OK,2023,Technology,Consumer,3036.0805,221.732,3
+OK,2023,Technology,Corporate,30017.108500000002,10455.312999999998,5
+OK,2023,Technology,Small Business,347.2675,-71.093,1
+OK,2024,Furniture,Home Office,7017.1,2539.59,2
+OK,2024,Office Supplies,Consumer,2311.44,-638.21,3
+OK,2024,Office Supplies,Corporate,931.6999999999999,-8.245999999999995,3
+OK,2024,Office Supplies,Home Office,281.96000000000004,-22.28,2
+OK,2024,Technology,Consumer,428.36,-69.12,2
+OK,2024,Technology,Corporate,1592.0415,-52.701,1
+OK,2024,Technology,Home Office,11532.99,2753.39,1
+OK,2025,Furniture,Consumer,9418.73,2245.24,1
+OK,2025,Furniture,Corporate,11303.970000000001,626.7299999999999,5
+OK,2025,Furniture,Home Office,3505.6,1019.7,1
+OK,2025,Office Supplies,Consumer,1191.01,-51.592000000000006,5
+OK,2025,Office Supplies,Corporate,1307.24,-31.038500000000003,6
+OK,2025,Office Supplies,Home Office,11730.980000000001,3282.835,7
+OK,2025,Technology,Consumer,3517.4105,494.794,2
+OK,2025,Technology,Corporate,7785.146,760.9649999999999,4
+OK,2025,Technology,Home Office,8168.835,1911.297,2
+OR,2022,Furniture,Corporate,12130.24,2544.75,4
+OR,2022,Furniture,Home Office,2438.7,-1413.18,1
+OR,2022,Furniture,Small Business,6668.856,871.97,1
+OR,2022,Office Supplies,Consumer,1708.1299999999999,-99.8055,7
+OR,2022,Office Supplies,Corporate,2026.2099999999998,24.043000000000006,4
+OR,2022,Office Supplies,Home Office,566.9,135.57,5
+OR,2022,Office Supplies,Small Business,154.15,-39.88,3
+OR,2022,Technology,Consumer,31348.862,13811.66,3
+OR,2022,Technology,Corporate,17527.7725,3013.3792,5
+OR,2022,Technology,Home Office,99.94,-55.84,1
+OR,2022,Technology,Small Business,6215.58,289.98999999999995,5
+OR,2023,Furniture,Consumer,28476.23,7089.450000000001,2
+OR,2023,Furniture,Corporate,4327.17,-1208.0500000000002,3
+OR,2023,Furniture,Home Office,2816.4880000000003,-1729.0900000000001,2
+OR,2023,Furniture,Small Business,11717.220000000001,1258.21,5
+OR,2023,Office Supplies,Consumer,562.9399999999999,21.550000000000004,2
+OR,2023,Office Supplies,Corporate,11863.06,1656.5584999999999,9
+OR,2023,Office Supplies,Home Office,1755.6399999999999,-676.186,6
+OR,2023,Office Supplies,Small Business,2435.71,-167.29999999999998,5
+OR,2023,Technology,Consumer,268.7105,-337.656,1
+OR,2023,Technology,Corporate,3600.3185,271.572,3
+OR,2023,Technology,Home Office,9313.654,2261.247,3
+OR,2023,Technology,Small Business,19224.92,6635.15,1
+OR,2024,Furniture,Corporate,11124.9,2314.2200000000003,2
+OR,2024,Office Supplies,Consumer,1756.0700000000002,345.11,5
+OR,2024,Office Supplies,Corporate,1582.5,-178.8285,7
+OR,2024,Office Supplies,Home Office,2012.9199999999998,-278.339,5
+OR,2024,Office Supplies,Small Business,3155.19,-596.4939999999999,9
+OR,2024,Technology,Corporate,17970.5055,3639.027,3
+OR,2024,Technology,Home Office,2690.6255,678.1569999999999,2
+OR,2024,Technology,Small Business,52726.31,-1263.9688999999998,7
+OR,2025,Furniture,Corporate,9591.45,-2327.77,5
+OR,2025,Furniture,Home Office,3793.76,148.02999999999997,2
+OR,2025,Furniture,Small Business,3131.738,-480.49,2
+OR,2025,Office Supplies,Consumer,1993.9299999999998,231.34,7
+OR,2025,Office Supplies,Corporate,2423.96,382.44000000000005,7
+OR,2025,Office Supplies,Home Office,837.05,-84.89999999999999,5
+OR,2025,Office Supplies,Small Business,4509.32,456.46,7
+OR,2025,Technology,Consumer,675.4625000000001,-791.374,2
+OR,2025,Technology,Corporate,23432.662,32.71359999999913,4
+OR,2025,Technology,Home Office,3112.8575,396.18,2
+OR,2025,Technology,Small Business,30556.571,8494.368,4
+PA,2022,Furniture,Consumer,4321.63,-1549.14,1
+PA,2022,Furniture,Corporate,17838.85,1481.315523,3
+PA,2022,Furniture,Home Office,27929.27,5216.905900000001,4
+PA,2022,Office Supplies,Consumer,188.88,-8.976500000000001,2
+PA,2022,Office Supplies,Corporate,9122.099999999999,547.437,4
+PA,2022,Office Supplies,Home Office,1251.69,-75.397,6
+PA,2022,Office Supplies,Small Business,9919.36,1083.3329999999999,16
+PA,2022,Technology,Consumer,1435.6745,-912.209,3
+PA,2022,Technology,Corporate,9573.939999999999,696.6325,7
+PA,2022,Technology,Home Office,169.11,-10.59,1
+PA,2022,Technology,Small Business,11145.882,2031.1599999999999,5
+PA,2023,Furniture,Consumer,15366.39,-2215.827969,6
+PA,2023,Furniture,Corporate,15808.916000000001,-957.397416,2
+PA,2023,Furniture,Home Office,21398.48,-1585.339603,9
+PA,2023,Furniture,Small Business,4904.092000000001,105.62895000000005,6
+PA,2023,Office Supplies,Corporate,11697.94,3736.215,9
+PA,2023,Office Supplies,Home Office,26715.56,4542.817,11
+PA,2023,Office Supplies,Small Business,5109.93,1351.7,8
+PA,2023,Technology,Consumer,2115.76,-1721.5100000000002,2
+PA,2023,Technology,Corporate,399.64,-15.4164,1
+PA,2023,Technology,Home Office,10898.626499999998,696.7520000000001,8
+PA,2023,Technology,Small Business,4098.96,1181.88,3
+PA,2024,Furniture,Consumer,3218.42,-1248.58,1
+PA,2024,Furniture,Corporate,1624.8000000000002,-1602.2754,2
+PA,2024,Furniture,Home Office,12578.699999999999,219.61000000000013,6
+PA,2024,Furniture,Small Business,19212.239999999998,-2891.774082,7
+PA,2024,Office Supplies,Consumer,613.4000000000001,-13.100000000000005,3
+PA,2024,Office Supplies,Corporate,1356.6299999999999,-80.21600000000001,6
+PA,2024,Office Supplies,Home Office,2120.06,70.91000000000001,10
+PA,2024,Office Supplies,Small Business,1198.46,78.14949999999999,7
+PA,2024,Technology,Home Office,6110.9310000000005,1318.279,2
+PA,2024,Technology,Small Business,5781.6990000000005,1172.659,2
+PA,2025,Furniture,Consumer,2247.74,-322.65999999999997,3
+PA,2025,Furniture,Corporate,23858.238,4654.44085,7
+PA,2025,Furniture,Home Office,1099.396,-594.5053989999999,3
+PA,2025,Furniture,Small Business,8207.73,-934.403125,4
+PA,2025,Office Supplies,Consumer,5662.950000000001,-1960.366,6
+PA,2025,Office Supplies,Corporate,2800.3,323.268,7
+PA,2025,Office Supplies,Home Office,7789.6,1687.9995,10
+PA,2025,Office Supplies,Small Business,8012.150000000001,0.5799999999998953,6
+PA,2025,Technology,Corporate,28182.443,8100.722000000001,6
+PA,2025,Technology,Home Office,4294.8225,417.847,3
+PA,2025,Technology,Small Business,205.24,-148.77,1
+RI,2022,Office Supplies,Consumer,129.3,40.2,1
+RI,2022,Office Supplies,Home Office,772.24,181.98,1
+RI,2022,Office Supplies,Small Business,8122.2,548.26,2
+RI,2022,Technology,Home Office,15464.01,4407.44,1
+RI,2022,Technology,Small Business,1285.55,-17.03,1
+RI,2023,Furniture,Home Office,1775.33,365.25,1
+RI,2023,Office Supplies,Consumer,135.91,37.5,1
+RI,2023,Office Supplies,Corporate,907.18,-236.6,1
+RI,2023,Technology,Corporate,3331.81,484.15,1
+RI,2023,Technology,Home Office,972.35,10.96,1
+RI,2023,Technology,Small Business,1920.4070000000002,-817.191,2
+RI,2024,Office Supplies,Home Office,305.05,23.12,1
+RI,2024,Technology,Corporate,4671.1495,947.313,1
+RI,2024,Technology,Home Office,1683.57,346.54,1
+RI,2024,Technology,Small Business,1942.1735,400.824,1
+RI,2025,Furniture,Small Business,3400.63,-892.79,1
+RI,2025,Office Supplies,Corporate,13.53,-6.73,1
+RI,2025,Technology,Small Business,3988.0895,969.858,1
+SC,2022,Furniture,Consumer,3674.08,112.44,1
+SC,2022,Furniture,Home Office,8149.164,1584.85,2
+SC,2022,Office Supplies,Consumer,4145.030000000001,-35.7485,5
+SC,2022,Office Supplies,Corporate,4819.55,74.87,8
+SC,2022,Office Supplies,Home Office,4944.12,-2043.0410000000002,5
+SC,2022,Office Supplies,Small Business,902.14,8.310000000000002,2
+SC,2022,Technology,Consumer,3340.456,-201.51300000000003,5
+SC,2022,Technology,Corporate,1610.29,221.38,1
+SC,2022,Technology,Home Office,8932.0185,1442.076,3
+SC,2022,Technology,Small Business,6427.258,1636.407,1
+SC,2023,Furniture,Home Office,1331.224,-401.42,1
+SC,2023,Office Supplies,Consumer,656.41,129.852,4
+SC,2023,Office Supplies,Corporate,87.7,-35.45,3
+SC,2023,Office Supplies,Home Office,1833.86,-1548.4735,10
+SC,2023,Technology,Consumer,357.01,64.5,1
+SC,2023,Technology,Corporate,20887.114999999998,5896.975,4
+SC,2023,Technology,Home Office,3931.318,1025.451,1
+SC,2023,Technology,Small Business,3760.3065,593.181,1
+SC,2024,Furniture,Consumer,5510.23,915.8,1
+SC,2024,Furniture,Corporate,7676.3099999999995,1449.7800000000002,4
+SC,2024,Furniture,Home Office,16740.77,5406.93,2
+SC,2024,Office Supplies,Consumer,1622.3,197.7455,5
+SC,2024,Office Supplies,Corporate,136.5,-216.66,1
+SC,2024,Office Supplies,Home Office,7259.22,1651.355,6
+SC,2024,Office Supplies,Small Business,548.9300000000001,85.87,2
+SC,2024,Technology,Corporate,2893.31,937.64,1
+SC,2025,Furniture,Consumer,2074.6,66.09,3
+SC,2025,Furniture,Home Office,1712.8700000000001,93.24,2
+SC,2025,Furniture,Small Business,2001.21,-49.94,2
+SC,2025,Office Supplies,Consumer,1588.0200000000002,599.65,4
+SC,2025,Office Supplies,Corporate,1538.95,-340.92,5
+SC,2025,Office Supplies,Home Office,2354.5099999999998,978.71,3
+SC,2025,Office Supplies,Small Business,425.07,58.76599999999999,3
+SC,2025,Technology,Consumer,2600.44,-921.94,1
+SC,2025,Technology,Corporate,117.13,-70.47,1
+SC,2025,Technology,Home Office,1247.8595,-55.803,1
+SD,2022,Furniture,Corporate,5282.990000000001,688.86,2
+SD,2022,Office Supplies,Corporate,1345.58,-712.86,6
+SD,2022,Office Supplies,Home Office,52.38,11.72,1
+SD,2022,Office Supplies,Small Business,2609.53,911.66,1
+SD,2023,Furniture,Home Office,3268.56,-1181.71,1
+SD,2023,Office Supplies,Consumer,260.37,44.15,1
+SD,2023,Office Supplies,Corporate,1646.47,743.59,1
+SD,2023,Office Supplies,Home Office,134.81,52.36,1
+SD,2023,Technology,Consumer,1576.223,286.119,1
+SD,2023,Technology,Corporate,17747.0,8258.3,2
+SD,2023,Technology,Home Office,5488.5265,1382.445,1
+SD,2023,Technology,Small Business,14556.67,3829.63,1
+SD,2024,Furniture,Corporate,8164.31,1555.44,2
+SD,2024,Office Supplies,Corporate,2444.58,481.16099999999994,4
+SD,2024,Technology,Corporate,5352.9345,1343.205,1
+SD,2025,Office Supplies,Consumer,115.54,43.35,1
+SD,2025,Office Supplies,Corporate,5126.3,2019.192,1
+TN,2022,Furniture,Corporate,5821.549999999999,-634.3300000000002,4
+TN,2022,Furniture,Home Office,2504.41,-547.89,1
+TN,2022,Furniture,Small Business,17567.379999999997,692.51,5
+TN,2022,Office Supplies,Consumer,7791.780000000001,2068.797,2
+TN,2022,Office Supplies,Corporate,6720.4,1069.4275,12
+TN,2022,Office Supplies,Home Office,9791.54,1939.88,5
+TN,2022,Office Supplies,Small Business,6087.26,-90.61450000000002,8
+TN,2022,Technology,Consumer,9528.494499999999,-3866.7349000000004,3
+TN,2022,Technology,Corporate,3913.4275000000002,27.623999999999995,3
+TN,2022,Technology,Home Office,187.37,-125.96,1
+TN,2022,Technology,Small Business,9624.8725,466.105,4
+TN,2023,Furniture,Consumer,3201.16,405.5,1
+TN,2023,Furniture,Corporate,8695.464,737.89,3
+TN,2023,Furniture,Home Office,17.3,-7.49,1
+TN,2023,Furniture,Small Business,1270.56,592.13,2
+TN,2023,Office Supplies,Consumer,3293.96,727.308,4
+TN,2023,Office Supplies,Corporate,314.21,49.77,1
+TN,2023,Office Supplies,Home Office,581.1800000000001,79.2345,2
+TN,2023,Office Supplies,Small Business,1073.11,-67.1915,6
+TN,2023,Technology,Corporate,945.0385000000001,-191.985,2
+TN,2023,Technology,Home Office,12195.83,3741.7239999999997,3
+TN,2023,Technology,Small Business,3918.3725,-154.736,3
+TN,2024,Furniture,Consumer,5349.21,61.9,1
+TN,2024,Furniture,Corporate,2003.39,-84.32,2
+TN,2024,Furniture,Home Office,690.14,206.78,2
+TN,2024,Furniture,Small Business,2616.2,1064.93,4
+TN,2024,Office Supplies,Consumer,1553.72,212.44,3
+TN,2024,Office Supplies,Corporate,388.58,-63.692,3
+TN,2024,Office Supplies,Home Office,1073.8999999999999,60.43999999999998,4
+TN,2024,Office Supplies,Small Business,12099.369999999999,1990.483,16
+TN,2024,Technology,Consumer,6866.407,2880.974,3
+TN,2024,Technology,Corporate,7931.04,2399.85,4
+TN,2024,Technology,Home Office,3988.8360000000002,1135.078,2
+TN,2025,Furniture,Consumer,186.02,16.48,1
+TN,2025,Furniture,Corporate,5366.160000000001,482.55,3
+TN,2025,Furniture,Small Business,14003.849999999999,-981.28,5
+TN,2025,Office Supplies,Consumer,699.96,-179.42000000000002,2
+TN,2025,Office Supplies,Corporate,7748.34,1976.0464999999997,10
+TN,2025,Office Supplies,Home Office,4816.39,-977.56,6
+TN,2025,Office Supplies,Small Business,18701.2,333.65700000000004,9
+TN,2025,Technology,Corporate,22306.657499999998,-753.8894,4
+TN,2025,Technology,Home Office,5636.979,1050.047,3
+TN,2025,Technology,Small Business,1389.98,-192.61,3
+TX,2022,Furniture,Consumer,20174.989999999998,-848.6857500000001,7
+TX,2022,Furniture,Corporate,34702.155999999995,3231.243,15
+TX,2022,Furniture,Home Office,39354.32,929.0179999999996,10
+TX,2022,Furniture,Small Business,5243.36,530.99,5
+TX,2022,Office Supplies,Consumer,7765.38,-1606.5315,17
+TX,2022,Office Supplies,Corporate,37575.51,7429.3025,30
+TX,2022,Office Supplies,Home Office,17589.69,2889.881,23
+TX,2022,Office Supplies,Small Business,1878.5,-1876.1815000000001,8
+TX,2022,Technology,Consumer,15522.8725,1377.544,9
+TX,2022,Technology,Corporate,45941.9365,11880.130000000001,12
+TX,2022,Technology,Home Office,39887.292499999996,7153.552,12
+TX,2022,Technology,Small Business,7211.305,58.58100000000002,4
+TX,2023,Furniture,Consumer,13202.616,-1100.5555,7
+TX,2023,Furniture,Corporate,23543.35,1617.6725000000001,12
+TX,2023,Furniture,Home Office,22742.27,3738.3179999999998,11
+TX,2023,Furniture,Small Business,4812.17,-769.3000000000001,3
+TX,2023,Office Supplies,Consumer,12904.64,2197.779,18
+TX,2023,Office Supplies,Corporate,12475.64,1709.786,24
+TX,2023,Office Supplies,Home Office,15678.82,2225.2455000000004,24
+TX,2023,Office Supplies,Small Business,4574.39,-104.8995,11
+TX,2023,Technology,Consumer,32518.163,7457.362999999999,11
+TX,2023,Technology,Corporate,19593.722,2279.519,10
+TX,2023,Technology,Home Office,6444.4015,299.4934,7
+TX,2023,Technology,Small Business,13964.825,2157.321,7
+TX,2024,Furniture,Consumer,21003.146,1415.95,7
+TX,2024,Furniture,Corporate,22439.41,-241.31034999999991,10
+TX,2024,Furniture,Home Office,18813.96,-89.32000000000014,8
+TX,2024,Office Supplies,Consumer,10700.14,1829.5500000000002,17
+TX,2024,Office Supplies,Corporate,25312.07,1837.9924999999994,34
+TX,2024,Office Supplies,Home Office,17683.62,3738.5144999999998,19
+TX,2024,Office Supplies,Small Business,8942.45,2607.192,18
+TX,2024,Technology,Consumer,11320.162,1504.5522999999998,6
+TX,2024,Technology,Corporate,43614.8715,8909.963,20
+TX,2024,Technology,Home Office,7874.089,1288.785,3
+TX,2024,Technology,Small Business,9937.828,-491.3499999999999,4
+TX,2025,Furniture,Consumer,9333.62,-598.6899999999999,11
+TX,2025,Furniture,Corporate,22021.662,-3391.6855,10
+TX,2025,Furniture,Home Office,7423.84,681.8700000000001,5
+TX,2025,Furniture,Small Business,5778.47,98.08999999999997,3
+TX,2025,Office Supplies,Consumer,6345.57,-334.389,15
+TX,2025,Office Supplies,Corporate,10616.38,-525.5820000000001,18
+TX,2025,Office Supplies,Home Office,23616.46,163.84500000000014,18
+TX,2025,Office Supplies,Small Business,29399.33,7802.951,17
+TX,2025,Technology,Consumer,7388.362,1523.3509999999999,6
+TX,2025,Technology,Corporate,64951.493,8797.2754,19
+TX,2025,Technology,Home Office,15785.7915,2267.132,8
+TX,2025,Technology,Small Business,8285.981,1920.254,4
+UT,2022,Furniture,Consumer,1641.15,-242.14999999999998,3
+UT,2022,Furniture,Corporate,8647.39,-2368.35,2
+UT,2022,Furniture,Home Office,11599.130000000001,1015.7,2
+UT,2022,Furniture,Small Business,3759.8819999999996,-1152.75,2
+UT,2022,Office Supplies,Consumer,958.36,-563.311,5
+UT,2022,Office Supplies,Corporate,7069.75,-1392.7645000000002,13
+UT,2022,Office Supplies,Home Office,4764.55,300.0300000000001,8
+UT,2022,Office Supplies,Small Business,174.64,-143.23,1
+UT,2022,Technology,Consumer,15008.580000000002,-1204.7467000000001,6
+UT,2022,Technology,Corporate,33318.109,5094.3465,5
+UT,2022,Technology,Home Office,711.875,217.332,1
+UT,2022,Technology,Small Business,994.228,-446.578,1
+UT,2023,Furniture,Corporate,9176.49,1409.78,4
+UT,2023,Office Supplies,Consumer,17479.870000000003,5601.41,3
+UT,2023,Office Supplies,Corporate,4746.35,523.788,6
+UT,2023,Office Supplies,Small Business,516.25,-62.87200000000001,2
+UT,2023,Technology,Corporate,1338.12,519.7,1
+UT,2023,Technology,Home Office,1392.8615,-76.75999999999999,2
+UT,2024,Furniture,Corporate,3301.33,-307.46,1
+UT,2024,Furniture,Home Office,477.39,-211.36,1
+UT,2024,Furniture,Small Business,5415.2,-167.73000000000002,2
+UT,2024,Office Supplies,Consumer,2146.24,-429.5435,5
+UT,2024,Office Supplies,Corporate,4737.7,744.2139999999999,12
+UT,2024,Office Supplies,Home Office,20841.46,6888.5740000000005,12
+UT,2024,Technology,Consumer,970.9504999999999,-708.188,2
+UT,2024,Technology,Corporate,2841.938,-844.943,7
+UT,2024,Technology,Home Office,8361.353,1229.694,4
+UT,2025,Furniture,Corporate,5972.900000000001,-863.0600000000001,3
+UT,2025,Furniture,Home Office,3133.2400000000002,-264.42,2
+UT,2025,Furniture,Small Business,1071.77,262.07,1
+UT,2025,Office Supplies,Consumer,211.60999999999999,-1.5939999999999994,3
+UT,2025,Office Supplies,Corporate,2595.5,97.87799999999999,7
+UT,2025,Office Supplies,Home Office,4771.41,-160.226,6
+UT,2025,Office Supplies,Small Business,1623.63,488.84749999999997,2
+UT,2025,Technology,Consumer,21802.4465,6074.879999999999,3
+UT,2025,Technology,Corporate,10033.0365,1547.0529999999999,3
+UT,2025,Technology,Home Office,1894.1655,134.73,1
+UT,2025,Technology,Small Business,8699.57,2613.68,2
+VA,2022,Furniture,Consumer,7620.43,909.96,2
+VA,2022,Furniture,Corporate,17774.68,2555.4,3
+VA,2022,Furniture,Home Office,6005.21,-450.7,1
+VA,2022,Furniture,Small Business,5490.900000000001,56.0,4
+VA,2022,Office Supplies,Consumer,14186.69,3256.9,13
+VA,2022,Office Supplies,Corporate,19046.170000000002,4890.036,9
+VA,2022,Office Supplies,Home Office,1660.2,284.81,3
+VA,2022,Office Supplies,Small Business,17446.61,5184.365,8
+VA,2022,Technology,Consumer,53827.810999999994,15814.286,8
+VA,2022,Technology,Corporate,1196.3845,-669.516,3
+VA,2022,Technology,Home Office,608.93,-193.9578,1
+VA,2022,Technology,Small Business,13455.7595,3758.4060000000004,4
+VA,2023,Furniture,Consumer,8412.289999999999,-1434.71,3
+VA,2023,Furniture,Corporate,7037.5,-117.66999999999999,5
+VA,2023,Furniture,Small Business,1786.6599999999999,0.39000000000000057,2
+VA,2023,Office Supplies,Consumer,11460.56,1072.4565,9
+VA,2023,Office Supplies,Corporate,7199.75,758.8525,13
+VA,2023,Office Supplies,Home Office,405.45,-211.57,2
+VA,2023,Office Supplies,Small Business,2782.0,731.206,6
+VA,2023,Technology,Consumer,10714.42,2723.2740000000003,2
+VA,2023,Technology,Corporate,29779.2,8746.550000000001,4
+VA,2023,Technology,Home Office,1560.02,593.9549999999999,2
+VA,2023,Technology,Small Business,469.438,-888.162,1
+VA,2024,Furniture,Consumer,88.1,-161.61,1
+VA,2024,Furniture,Corporate,7780.16,1146.44,2
+VA,2024,Furniture,Home Office,3667.54,329.78000000000003,3
+VA,2024,Furniture,Small Business,404.54,43.99,1
+VA,2024,Office Supplies,Consumer,693.3299999999999,-35.271,5
+VA,2024,Office Supplies,Corporate,6849.31,247.01400000000012,12
+VA,2024,Office Supplies,Home Office,8368.61,409.54,5
+VA,2024,Office Supplies,Small Business,596.5699999999999,-238.329,4
+VA,2024,Technology,Corporate,221.42,-142.02,1
+VA,2024,Technology,Home Office,220.79,-91.51,1
+VA,2024,Technology,Small Business,667.998,251.262,1
+VA,2025,Furniture,Consumer,10828.66,2168.6800000000003,3
+VA,2025,Furniture,Corporate,4446.24,-132.01999999999998,3
+VA,2025,Furniture,Small Business,5128.6,-487.23,3
+VA,2025,Office Supplies,Consumer,3242.06,-2.940499999999949,9
+VA,2025,Office Supplies,Corporate,4456.76,-1017.4375,2
+VA,2025,Office Supplies,Home Office,9489.49,-1251.306,7
+VA,2025,Office Supplies,Small Business,8534.0,571.863,10
+VA,2025,Technology,Consumer,40010.4535,7343.035,7
+VA,2025,Technology,Corporate,3281.0660000000003,-88.53699999999999,3
+VA,2025,Technology,Home Office,13101.037999999999,3616.657,3
+VA,2025,Technology,Small Business,7196.8855,1871.316,4
+VT,2022,Furniture,Corporate,5718.85,-2426.55,1
+VT,2022,Furniture,Home Office,8958.46,2593.14,1
+VT,2022,Furniture,Small Business,6195.889999999999,-422.5,2
+VT,2022,Office Supplies,Corporate,1426.74,77.32,2
+VT,2022,Office Supplies,Home Office,752.63,172.94,1
+VT,2022,Office Supplies,Small Business,501.38,-71.95,1
+VT,2022,Technology,Consumer,2215.96,-101.6595,1
+VT,2022,Technology,Corporate,1177.5,420.05,1
+VT,2022,Technology,Home Office,16071.665500000001,1498.992,2
+VT,2022,Technology,Small Business,4364.34,1715.4971,3
+VT,2023,Furniture,Consumer,224.744,54.59805,1
+VT,2023,Furniture,Small Business,121.624,11.65095,1
+VT,2023,Office Supplies,Consumer,242.8,95.91,1
+VT,2023,Office Supplies,Corporate,689.81,-114.82,3
+VT,2023,Office Supplies,Home Office,3935.3600000000006,-1601.017,3
+VT,2023,Office Supplies,Small Business,353.02,72.55,1
+VT,2023,Technology,Consumer,209.12,-116.21,1
+VT,2023,Technology,Corporate,1668.63,252.75,2
+VT,2024,Furniture,Corporate,3112.5,-885.2890500000001,2
+VT,2024,Furniture,Small Business,1921.12,-234.78,3
+VT,2024,Office Supplies,Consumer,665.89,229.755,2
+VT,2024,Office Supplies,Corporate,217.45999999999998,41.1195,2
+VT,2024,Office Supplies,Home Office,369.90999999999997,13.911999999999999,2
+VT,2024,Office Supplies,Small Business,193.25,71.55,1
+VT,2024,Technology,Small Business,8237.0875,1432.4248,4
+VT,2025,Furniture,Home Office,2643.15,-715.1144,1
+VT,2025,Furniture,Small Business,8305.19,1383.32,1
+VT,2025,Office Supplies,Consumer,260.08,-37.85,1
+VT,2025,Office Supplies,Corporate,5876.2699999999995,872.1,7
+VT,2025,Office Supplies,Home Office,242.9,-120.05,2
+VT,2025,Office Supplies,Small Business,1956.38,-507.07000000000005,2
+VT,2025,Technology,Consumer,1341.31,5.55,1
+VT,2025,Technology,Home Office,9431.62,2718.6600000000003,2
+WA,2022,Furniture,Consumer,18523.66,5219.11,3
+WA,2022,Furniture,Corporate,31145.92,2984.6899999999996,4
+WA,2022,Furniture,Home Office,2453.3,-111.4,1
+WA,2022,Office Supplies,Consumer,1228.8400000000001,-181.17,8
+WA,2022,Office Supplies,Corporate,36953.93,15502.1005,7
+WA,2022,Office Supplies,Home Office,1207.49,-437.42999999999995,4
+WA,2022,Office Supplies,Small Business,1320.31,-45.36250000000001,8
+WA,2022,Technology,Consumer,53293.9735,-8238.3667,9
+WA,2022,Technology,Corporate,19500.889,-6381.9362,5
+WA,2022,Technology,Small Business,23471.467,5104.591,5
+WA,2023,Furniture,Consumer,3613.66,-1052.92,3
+WA,2023,Furniture,Corporate,16832.99,-331.57,4
+WA,2023,Furniture,Home Office,11541.730000000001,-1355.88,2
+WA,2023,Furniture,Small Business,8139.469999999999,99.96000000000004,4
+WA,2023,Office Supplies,Consumer,4065.2400000000002,786.0010000000001,11
+WA,2023,Office Supplies,Corporate,4773.3099999999995,259.7585,10
+WA,2023,Office Supplies,Home Office,822.65,-369.61,4
+WA,2023,Office Supplies,Small Business,4300.96,275.7,7
+WA,2023,Technology,Consumer,5121.522,1188.549,2
+WA,2023,Technology,Corporate,8012.572999999999,1454.6770000000001,4
+WA,2023,Technology,Home Office,1418.956,-447.414,1
+WA,2023,Technology,Small Business,2111.9695,72.21699999999998,2
+WA,2024,Furniture,Consumer,28027.89,387.99999999999994,4
+WA,2024,Furniture,Corporate,13970.66,1821.62,4
+WA,2024,Furniture,Home Office,255.65,-148.8,1
+WA,2024,Furniture,Small Business,2718.37,489.21999999999997,2
+WA,2024,Office Supplies,Consumer,5019.120000000001,843.6575,9
+WA,2024,Office Supplies,Corporate,965.1800000000001,37.761500000000005,3
+WA,2024,Office Supplies,Home Office,4607.44,916.1044999999999,2
+WA,2024,Office Supplies,Small Business,18757.260000000002,1062.57,10
+WA,2024,Technology,Consumer,67691.2905,20180.535,10
+WA,2024,Technology,Corporate,3072.2484999999997,613.037,2
+WA,2024,Technology,Home Office,10155.158500000001,3547.5550000000003,2
+WA,2024,Technology,Small Business,1029.8855,-620.829,1
+WA,2025,Furniture,Consumer,14114.9,-287.1,9
+WA,2025,Furniture,Corporate,977.85,-359.38,2
+WA,2025,Furniture,Home Office,16068.19,-2229.98,4
+WA,2025,Furniture,Small Business,2618.27,-2067.05,3
+WA,2025,Office Supplies,Consumer,7217.5599999999995,-333.2155,12
+WA,2025,Office Supplies,Corporate,909.47,-238.3005,10
+WA,2025,Office Supplies,Home Office,4364.26,1500.0175,8
+WA,2025,Office Supplies,Small Business,8134.5,2815.524,8
+WA,2025,Technology,Consumer,30971.2245,6583.992,9
+WA,2025,Technology,Corporate,3676.4395,51.28999999999999,4
+WA,2025,Technology,Home Office,5652.666,-4248.8878,4
+WA,2025,Technology,Small Business,49526.1345,-2315.8525,9
+WI,2022,Furniture,Consumer,2413.53,544.04,1
+WI,2022,Furniture,Home Office,16184.69,3650.67,4
+WI,2022,Furniture,Small Business,383.45,-244.47,1
+WI,2022,Office Supplies,Consumer,739.94,370.23,1
+WI,2022,Office Supplies,Corporate,1509.9099999999999,332.52099999999996,3
+WI,2022,Office Supplies,Home Office,6156.26,673.8915,18
+WI,2022,Office Supplies,Small Business,6520.01,2280.9635,6
+WI,2022,Technology,Corporate,19330.637,-3165.9308,5
+WI,2022,Technology,Home Office,28121.537,4586.1933,8
+WI,2022,Technology,Small Business,2021.5075000000002,701.045,2
+WI,2023,Furniture,Consumer,8955.34,2081.48,1
+WI,2023,Furniture,Home Office,307.49,61.51,1
+WI,2023,Furniture,Small Business,3698.93,-1686.288,3
+WI,2023,Office Supplies,Consumer,95.22,-33.4,1
+WI,2023,Office Supplies,Corporate,610.54,-193.19,2
+WI,2023,Office Supplies,Home Office,23208.120000000003,9417.725,10
+WI,2023,Office Supplies,Small Business,2589.66,-658.31,6
+WI,2023,Technology,Consumer,196.12,4.41,1
+WI,2023,Technology,Corporate,1143.88,-88.7,1
+WI,2023,Technology,Home Office,16762.1,5705.009999999999,4
+WI,2023,Technology,Small Business,1271.039,140.21499999999997,2
+WI,2024,Furniture,Consumer,26453.66,4124.21,4
+WI,2024,Furniture,Corporate,4647.69,182.53,1
+WI,2024,Furniture,Home Office,6729.9,-350.56,3
+WI,2024,Office Supplies,Consumer,3762.5099999999998,-1115.4,2
+WI,2024,Office Supplies,Corporate,1416.6999999999998,338.90000000000003,4
+WI,2024,Office Supplies,Home Office,17237.989999999998,167.80049999999991,13
+WI,2024,Office Supplies,Small Business,844.74,-303.8235,4
+WI,2024,Technology,Consumer,16886.816000000003,851.5347999999999,4
+WI,2024,Technology,Corporate,2503.3265,447.12,1
+WI,2024,Technology,Home Office,7800.8035,34.740999999999985,4
+WI,2024,Technology,Small Business,4393.75,215.31,1
+WI,2025,Furniture,Consumer,3642.92,64.81,2
+WI,2025,Furniture,Corporate,8556.99,-1872.2680000000003,2
+WI,2025,Furniture,Home Office,19529.879999999997,-1052.751,4
+WI,2025,Furniture,Small Business,759.94,-226.45,1
+WI,2025,Office Supplies,Consumer,1040.18,-233.8505,4
+WI,2025,Office Supplies,Corporate,2561.48,182.0045,5
+WI,2025,Office Supplies,Home Office,5609.55,-32.04699999999997,13
+WI,2025,Office Supplies,Small Business,1354.32,-318.39050000000003,6
+WI,2025,Technology,Corporate,9862.453000000001,862.119,3
+WI,2025,Technology,Home Office,3278.892,527.283,3
+WI,2025,Technology,Small Business,23172.3985,7468.4692000000005,4
+WV,2022,Furniture,Corporate,18302.6,1893.426875,4
+WV,2022,Furniture,Small Business,307.76,-22.88,1
+WV,2022,Office Supplies,Corporate,2325.54,545.34,3
+WV,2022,Office Supplies,Home Office,352.44,-80.53,1
+WV,2022,Technology,Home Office,336.85,-40.76,1
+WV,2022,Technology,Small Business,1129.9305,574.155,1
+WV,2023,Furniture,Consumer,7680.29,-513.79042,1
+WV,2023,Office Supplies,Corporate,3589.9700000000003,703.09,5
+WV,2023,Office Supplies,Home Office,4813.67,44.58,1
+WV,2023,Technology,Corporate,87.11,-43.65,1
+WV,2023,Technology,Home Office,2249.05,-571.24,1
+WV,2024,Furniture,Corporate,14960.096,-969.048366,1
+WV,2024,Furniture,Home Office,579.71,24.2964,1
+WV,2024,Furniture,Small Business,97.65,-90.07,1
+WV,2024,Office Supplies,Corporate,245.42,-151.32,2
+WV,2024,Office Supplies,Home Office,673.59,156.66,2
+WV,2024,Office Supplies,Small Business,1408.34,176.63,1
+WV,2024,Technology,Corporate,2115.91,-738.06,3
+WV,2024,Technology,Home Office,822.7,141.28,1
+WV,2025,Furniture,Consumer,3877.88,-1331.553366,1
+WV,2025,Office Supplies,Consumer,1378.8799999999999,98.79000000000002,2
+WV,2025,Office Supplies,Corporate,43.9,-15.03,1
+WV,2025,Office Supplies,Home Office,1334.21,-546.1890000000001,3
+WV,2025,Technology,Corporate,3295.15,1070.18,1
+WV,2025,Technology,Home Office,2750.7105,791.901,1
+WV,2025,Technology,Small Business,2259.0,121.4,2
+WY,2022,Furniture,Consumer,3514.67,965.8,2
+WY,2022,Office Supplies,Consumer,38.96,0.37,1
+WY,2023,Furniture,Consumer,1294.04,-323.18,1
+WY,2023,Furniture,Home Office,2200.64,-514.18,1
+WY,2023,Office Supplies,Consumer,392.57,22.25,1
+WY,2023,Office Supplies,Corporate,82.12,-121.5895,1
+WY,2023,Office Supplies,Home Office,280.24,-121.03,2
+WY,2023,Technology,Home Office,12007.05,2713.95,1
+WY,2024,Furniture,Corporate,978.4,-211.58,1
+WY,2024,Furniture,Home Office,823.78,343.05,1
+WY,2024,Furniture,Small Business,4644.87,-1291.39,1
+WY,2024,Technology,Corporate,20545.4955,4867.77,3
+WY,2024,Technology,Home Office,469.8375,-159.236,1
+WY,2025,Office Supplies,Consumer,322.47,72.28,1
+WY,2025,Office Supplies,Corporate,1041.66,480.5305,1
+WY,2025,Office Supplies,Small Business,163.54,-95.059,1
+WY,2025,Technology,Small Business,2390.54,756.1,1
