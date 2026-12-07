@@ -26,7 +26,7 @@ def quitar():
 st.markdown(
     '<div class="page-h">¿Más tiendas Walmart significa más ventas?</div>'
     '<div class="lead">Sí, los estados con más tiendas venden más. Pero solo porque son más grandes.</div>'
-    '<span class="badge">Fechas de venta simuladas</span>',
+    '<span class="badge">Fechas de ventas</span>',
     unsafe_allow_html=True)
 st.write("")
 
