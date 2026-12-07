@@ -51,7 +51,7 @@ with fb[0]:
         st.pills("Región", REGIONES, selection_mode="multi", default=REGIONES, key="f_reg", label_visibility="collapsed")
         st.markdown("**Presencia de tiendas** (cuántas tiene el estado)")
         st.pills("Presencia de tiendas", GRUPOS, selection_mode="multi", default=GRUPOS, key="f_gru", label_visibility="collapsed")
-        st.markdown("**Año** (fechas simuladas)")
+        st.markdown("**Año**")
         st.pills("Año", ANIOS, selection_mode="multi", default=ANIOS, key="f_anio", label_visibility="collapsed")
         st.markdown("**Categoría de producto**")
         st.pills("Categoría de producto", CATS, selection_mode="multi", default=CATS, key="f_cat", format_func=CAT_ES.get, label_visibility="collapsed")
