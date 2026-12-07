@@ -235,7 +235,7 @@ with st.container(border=True):
             lay(fa, h=220, legend=False, mt=4)
             fa.update_yaxes(tickprefix="$", tickformat="~s")
             with g3:
-                head("Ventas por año (fechas simuladas)")
+                head("Ventas por año")
                 st.plotly_chart(fa, theme=None, key="det_a", config=CFG, width="stretch")
         else:
             g2.info("Este estado no tiene registros de venta con los filtros actuales.")
