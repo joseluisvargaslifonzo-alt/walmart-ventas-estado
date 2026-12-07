@@ -26,7 +26,7 @@ def quitar():
 st.markdown(
     '<div class="page-h">¿Más tiendas Walmart significa más ventas?</div>'
     '<div class="lead">Sí, los estados con más tiendas venden más. Pero solo porque son más grandes.</div>'
-    '<span class="badge">Fechas de venta simuladas</span><span class="badge mut">Origen de las ventas sin confirmar</span>',
+    '<span class="badge">Fechas de venta simuladas</span>',
     unsafe_allow_html=True)
 st.write("")
 
@@ -127,7 +127,6 @@ with st.expander("Qué no podemos decir"):
     st.markdown(
         '<div class="lim">'
         '<div><div class="t">Las fechas son simuladas</div><div class="d">Movimos las ventas diez años. Los años no son reales.</div></div>'
-        '<div><div class="t">El origen no está confirmado</div><div class="d">No consta que las ventas sean de Walmart.</div></div>'
         '<div><div class="t">Un estado no es una ciudad</div><div class="d">No sirve para hablar de ciudades ni de tiendas sueltas.</div></div>'
         '<div><div class="t">Relación no es causa</div><div class="d">Aquí, la población mueve a las dos cosas.</div></div>'
         '</div>', unsafe_allow_html=True)

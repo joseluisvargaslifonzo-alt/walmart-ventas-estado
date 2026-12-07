@@ -6,7 +6,7 @@ import streamlit as st
 st.set_page_config(page_title="Tiendas Walmart y ventas por estado", page_icon=":material/storefront:",
                    layout="wide", initial_sidebar_state="collapsed")
 
-from common import css, pie_de_pagina  # noqa: E402  (set_page_config debe ir primero)
+from common import css  # noqa: E402  (set_page_config debe ir primero)
 
 css()
 
@@ -18,4 +18,3 @@ paginas = [
     st.Page("p_acerca.py", title="Acerca de", icon=":material/info:", url_path="acerca-de"),
 ]
 st.navigation(paginas, position="top").run()
-pie_de_pagina()

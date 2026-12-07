@@ -13,21 +13,19 @@ df = tabla_estados(est, cubo)
 st.markdown('<div class="page-h sm">Datos y método</div>'
             '<div class="sub">De dónde salen las cifras, cómo las calculamos y qué significa cada término.</div>', unsafe_allow_html=True)
 
-t1, t2, t3, t4 = st.tabs(["Datos", "Cómo se hizo", "Glosario", "Límites y fuentes"])
+t1, t2, t3 = st.tabs(["Datos", "Cómo se hizo", "Glosario"])
 
 # ───────────────────────── datos ─────────────────────────
 with t1:
     h2("Tres fuentes, una fila por estado", "Cruzamos el listado de tiendas, un archivo de ventas y la población del Censo 2020.")
     src = pd.DataFrame([
         ("Listado de tiendas Walmart", "Nombre y ubicación de cada tienda", f"{S['tiendas_total']:,} tiendas", "Noviembre de 2018"),
-        ("Ventas minoristas de terceros", "Estado, categoría, tipo de cliente, monto y ganancia", f"{S['registros']:,} ventas en 5,496 pedidos", "2012-2015 (movidas a 2022-2025)"),
+        ("Ventas minoristas de terceros", "Estado, categoría, tipo de cliente, monto y ganancia", f"{S['registros']:,} ventas en 5,496 pedidos", "Movidas a 2022-2025"),
         ("Censo 2020 de EE. UU.", "Habitantes de cada estado", "52 estados y territorios", "2020")],
         columns=["Fuente", "Qué contiene", "Tamaño", "Fechas"])
     tabla_html(src, primera=True)
 
-    h2("Qué hicimos con las fechas")
-    st.markdown('<div class="prose">Las ventas son de 2012 a 2015. Movimos las fechas <b>diez años</b>, a 2022-2025, para que coincidan con el periodo del proyecto. '
-                'No cambia ningún monto ni estado.</div>', unsafe_allow_html=True)
+    h2("Lo que se hizo")
 
     st.write("")
     with st.expander("Ver la comprobación de que no se perdió nada"):
@@ -67,7 +65,7 @@ with t2:
         ("Entender el problema", "La pregunta y los objetivos."),
         ("Conocer los datos", "Fuentes, estructura y cobertura."),
         ("Preparar los datos", "Unir por estado, mover fechas, sumar población."),
-        ("Analizar", "Pruebas estadísticas. No hay modelo de predicción."),
+        ("Analizar", "Pruebas estadísticas."),
         ("Evaluar", "Tamaño de los efectos y pruebas de solidez."),
         ("Publicar", "Este sitio y el informe final.")], columns=["Paso", "Qué hicimos"])
     tabla_html(fases, primera=True)
@@ -128,27 +126,3 @@ with t3:
         glosario(CLAVE)
         with st.expander(f"Ver los otros {len(MAS)} términos"):
             glosario(MAS)
-
-# ───────────────────────── límites y fuentes ─────────────────────────
-with t4:
-    h2("Límites del análisis")
-    st.markdown(
-        '<div class="lim">'
-        '<div><div class="t">Fechas simuladas</div><div class="d">Los años no son reales. Las pruebas no usan la fecha.</div></div>'
-        '<div><div class="t">Origen de las ventas</div><div class="d">No consta que sean de Walmart. No valen para sus tiendas ni clientes.</div></div>'
-        '<div><div class="t">Fuentes de épocas distintas</div><div class="d">Tiendas de 2018 y ventas de 2022-2025 (simuladas). Suponemos que la red no cambió mucho.</div></div>'
-        '<div><div class="t">Pocos estados</div><div class="d">48 estados, 16 por grupo: cuesta ver diferencias moderadas. DC, Hawái, Alaska y Puerto Rico no tienen ventas.</div></div>'
-        '<div><div class="t">Ventas según el archivo</div><div class="d">Dependen de cuántas ventas trae el archivo, no de lo vendido de verdad.</div></div>'
-        '<div><div class="t">Relación no es causa</div><div class="d">No estimamos qué pasaría al abrir una tienda.</div></div>'
-        '</div>', unsafe_allow_html=True)
-    st.write("")
-    with st.expander("Fuentes y bibliografía"):
-        st.markdown(
-            '<div class="prose">'
-            'U.S. Census Bureau. (2021). <i>2020 Census apportionment results</i> [Table 2. Resident population for the 50 states, the District of Columbia, and Puerto Rico: 2020 Census]. '
-            '<a href="https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html" target="_blank">census.gov</a><br><br>'
-            'Spearman, C. (1904). The proof and measurement of association between two things. <i>The American Journal of Psychology, 15</i>(1), 72-101. '
-            '<a href="https://doi.org/10.2307/1412159" target="_blank">doi.org/10.2307/1412159</a><br><br>'
-            'Kruskal, W. H., y Wallis, W. A. (1952). Use of ranks in one-criterion variance analysis. <i>Journal of the American Statistical Association, 47</i>(260), 583-621.<br><br>'
-            'Contornos de los estados: archivo GeoJSON público y simplificado.'
-            '</div>', unsafe_allow_html=True)

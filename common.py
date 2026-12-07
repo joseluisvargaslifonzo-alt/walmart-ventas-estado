@@ -174,11 +174,6 @@ def h2(t, s=""):
     st.markdown(f'<div class="h2">{t}</div>' + (f'<div class="h2-s">{s}</div>' if s else ""), unsafe_allow_html=True)
 
 
-def pie_de_pagina():
-    st.markdown('<div class="foot"><b>Tiendas Walmart y ventas por estado.</b> Trabajo académico, sin relación con Walmart. Las ventas tienen fechas simuladas.</div>',
-                unsafe_allow_html=True)
-
-
 # ───────────────────────── formato ─────────────────────────
 def usd(v, d=0):
     return f"${v:,.{d}f}"
