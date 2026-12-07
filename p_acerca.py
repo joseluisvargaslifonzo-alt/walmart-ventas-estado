@@ -8,18 +8,11 @@ st.markdown('<div class="page-h sm">Acerca del proyecto</div>'
             '<div class="sub">Proyecto integrador de Big Data y Ciencia de Datos. Departamento de Tecnología Digital, Lima, Perú, 2026-II.</div>',
             unsafe_allow_html=True)
 
-c1, c2 = st.columns([1, 1], gap="large")
-with c1:
-    h2("Equipo")
-    st.markdown(
-        '<div class="find"><div class="find-h">Vargas Lifonzo, José Luis</div><div class="find-t">Integrante</div></div>'
-        '<div class="find"><div class="find-h">Puente Cabello, Kalheb Edgardo</div><div class="find-t">Integrante</div></div>'
-        '<div class="find"><div class="find-h">Raúl López Amesquita</div><div class="find-t">Asesor</div></div>', unsafe_allow_html=True)
-with c2:
-    h2("Qué es y qué no es")
-    st.markdown(
-        '<div class="prose" style="color:#9FB0A8">Es un trabajo académico, sin relación con Walmart. Las ventas vienen de un archivo de terceros, con fechas simuladas. '
-        'Sirve para priorizar qué estados estudiar primero para una tienda nueva, no para decidir dónde abrir.</div>', unsafe_allow_html=True)
+h2("Equipo")
+st.markdown(
+    '<div class="find"><div class="find-h">Vargas Lifonzo, José Luis</div><div class="find-t">Integrante</div></div>'
+    '<div class="find"><div class="find-h">Puente Cabello, Kalheb Edgardo</div><div class="find-t">Integrante</div></div>'
+    '<div class="find"><div class="find-h">Raúl López Amesquita</div><div class="find-t">Asesor</div></div>', unsafe_allow_html=True)
 
 h2("Código y datos")
 st.markdown('<div class="prose" style="color:#9FB0A8">Hecho con Streamlit y Plotly. El código y los datos son públicos, para repetir las cifras.</div>', unsafe_allow_html=True)

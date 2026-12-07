@@ -147,7 +147,6 @@ with tab4:
     mx, mn = max(anios, key=lambda y: an[y][2]), min(anios, key=lambda y: an[y][2])
     rr = [an[y][1] for y in anios]
     lead(f"Se vende más en {mx} y menos en {mn}. La relación entre tiendas y ventas aparece todos los años, entre {min(rr):.2f} y {max(rr):.2f}.")
-    st.markdown('<div class="note">Años simulados: las ventas son de 2012 a 2015 y movimos las fechas diez años.</div>', unsafe_allow_html=True)
     st.write("")
     sub = cubo.merge(est[["state_abbr", "grupo"]], on="state_abbr")
     sub = sub[sub.grupo.isin(GRUPOS)]
@@ -173,7 +172,7 @@ with tab4:
         panel("Ventas totales por año", f2, "an_ev2")
     st.write("")
     with st.expander("Ver la tabla"):
-        ta = pd.DataFrame({"Año (simulado)": [str(y) for y in anios], "Estados con ventas": [str(an[y][0]) for y in anios],
+        ta = pd.DataFrame({"Año": [str(y) for y in anios], "Estados con ventas": [str(an[y][0]) for y in anios],
                            "Ventas": [usd(an[y][2]) for y in anios], "Relación tiendas y ventas": [sgn(an[y][1], 3) for y in anios]})
         tabla_html(ta, num=("Estados con ventas", "Ventas", "Relación tiendas y ventas"), primera=True)
 
@@ -247,7 +246,7 @@ with tab5:
         with st.container(border=True):
             st.markdown('<div class="sec">Qué no muestra</div>', unsafe_allow_html=True)
             st.markdown(f'<div class="cap" style="font-size:.92rem">Que una tienda nueva vaya a vender. Al descontar la población, tener más tiendas no se asocia con más ventas '
-                        f'(ρ parcial = {sgn(S["rp"], 2)}). Tampoco incluye costos, competencia, permisos ni terreno, y las ventas no están acreditadas como de Walmart.</div><div style="height:.4rem"></div>',
+                        f'(ρ parcial = {sgn(S["rp"], 2)}). Tampoco incluye costos, competencia, permisos ni terreno.</div><div style="height:.4rem"></div>',
                         unsafe_allow_html=True)
 
     with st.expander("Cómo se eligieron los estados"):
@@ -256,5 +255,5 @@ with tab5:
             f"Un estado entra a la lista si cumple tres condiciones: tiene más habitantes por tienda que el estado típico ({med_h:,.0f}), tiene más ventas por tienda que el estado típico "
             f"({usd(med_v)}) y el archivo trae {MIN_REG} o más ventas suyas. Con menos de {MIN_REG} ventas, el promedio de un estado depende de muy pocos datos. "
             f"Cumplen las dos primeras pero no la tercera: {nombres_pocos}.\n\n"
-            "Los habitantes por tienda salen del Censo 2020 y del listado de tiendas de noviembre de 2018. Las ventas son las del archivo, con fechas simuladas. "
+            "Los habitantes por tienda salen del Censo 2020 y del listado de tiendas de noviembre de 2018. Las ventas son las del archivo. "
             "No se usa la relación entre habitantes por tienda y ventas por tienda como prueba, porque las dos medidas comparten el mismo divisor (las tiendas).")
