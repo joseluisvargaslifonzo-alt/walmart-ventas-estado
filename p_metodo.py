@@ -19,8 +19,8 @@ t1, t2, t3 = st.tabs(["Datos", "Cómo se hizo", "Glosario"])
 with t1:
     h2("Tres fuentes, una fila por estado", "Cruzamos el listado de tiendas, un archivo de ventas y la población del Censo 2020.")
     src = pd.DataFrame([
-        ("Listado de tiendas Walmart", "Nombre y ubicación de cada tienda", f"{S['tiendas_total']:,} tiendas", "Noviembre de 2018"),
-        ("Ventas minoristas de terceros", "Estado, categoría, tipo de cliente, monto y ganancia", f"{S['registros']:,} ventas en 5,496 pedidos", "Movidas a 2022-2025"),
+        ("Listado de tiendas Walmart", "Nombre y ubicación de cada tienda", f"{S['tiendas_total']:,} tiendas", "Noviembre de 2022"),
+        ("Ventas minoristas de terceros", "Estado, categoría, tipo de cliente, monto y ganancia", f"{S['registros']:,} ventas en 5,496 pedidos", "Abarca del 2022-2025"),
         ("Censo 2020 de EE. UU.", "Habitantes de cada estado", "52 estados y territorios", "2020")],
         columns=["Fuente", "Qué contiene", "Tamaño", "Fechas"])
     tabla_html(src, primera=True)
