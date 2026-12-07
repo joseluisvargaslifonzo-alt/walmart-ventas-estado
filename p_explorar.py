@@ -112,7 +112,7 @@ else:
     hl = kpi("Relación entre tiendas y ventas", "–", "faltan estados para calcularla", "hl")
 st.markdown('<div class="kpis">'
             + kpi("Estados con ventas", f"{n}<small>de 52</small>", "de los que tienen tiendas")
-            + kpi("Tiendas", f"{tiendas_f:,}", "listado de noviembre de 2018")
+            + kpi("Tiendas", f"{tiendas_f:,}", "listado de noviembre de 2022")
             + kpi("Ventas", f"${tot_v / 1e6:,.2f}<small>M</small>", "USD")
             + kpi("Ganancia", f"${tot_g / 1e6:,.2f}<small>M</small>", f"{tot_g / tot_v * 100:.1f} % de las ventas" if tot_v else "")
             + kpi("Ventas por tienda", f"${tot_v / act.n_tiendas.sum():,.0f}" if n else "–", "promedio")
