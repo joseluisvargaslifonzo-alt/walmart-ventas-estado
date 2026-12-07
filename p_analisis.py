@@ -3,8 +3,9 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from common import (ACCENT, BG, CARD, CAT, CAT_ES, CFG, GCOL, GRUPOS, SEG_ES, TEXT, cargar, fig_dispersion, fig_rho, fuerza, lay, logticks,
+from common import (ACCENT, BG, CARD, CAT, CAT_ES, CFG, GCOL, GRUPOS, MUTED, SEG_ES, TEXT, cargar, fig_dispersion, fig_rho, fuerza, lay, logticks,
                     pfmt, resumen, sgn, tabla_estados, tabla_html, usd)
+from common import alto
 
 est, cubo = cargar()
 S = resumen()
@@ -15,7 +16,7 @@ G = S["grupos"]
 st.markdown('<div class="page-h sm">El análisis, paso a paso</div>'
             '<div class="sub">Una conclusión por pestaña. Las pruebas estadísticas están en los desplegables.</div>', unsafe_allow_html=True)
 
-tab1, tab2, tab3, tab4 = st.tabs(["Tiendas, población y ventas", "Pocas, medias y muchas tiendas", "Qué se vende y a quién", "Año por año"])
+tab1, tab2, tab3, tab4, tab5 = st.tabs(["Tiendas, población y ventas", "Pocas, medias y muchas tiendas", "Qué se vende y a quién", "Año por año", "Dónde abrir una tienda"])
 
 
 def panel(titulo, fig, key, sub=""):
@@ -175,3 +176,85 @@ with tab4:
         ta = pd.DataFrame({"Año (simulado)": [str(y) for y in anios], "Estados con ventas": [str(an[y][0]) for y in anios],
                            "Ventas": [usd(an[y][2]) for y in anios], "Relación tiendas y ventas": [sgn(an[y][1], 3) for y in anios]})
         tabla_html(ta, num=("Estados con ventas", "Ventas", "Relación tiendas y ventas"), primera=True)
+
+
+# ───────────────────────── 5. dónde abrir una tienda ─────────────────────────
+with tab5:
+    MIN_REG = 100                                   # ventas mínimas en el archivo para fiarse del promedio de un estado
+    q = a.copy()
+    q["hab_x_tienda"] = q.poblacion_2020 / q.n_tiendas
+    med_h, med_v = q.hab_x_tienda.median(), q.ventas_por_tienda.median()
+    q["cuadrante"] = (q.hab_x_tienda > med_h) & (q.ventas_por_tienda > med_v)
+    q["cand"] = q.cuadrante & (q.registros >= MIN_REG)
+    cand = q[q.cand].sort_values("hab_x_tienda", ascending=False)
+    pocos = q[q.cuadrante & ~q.cand].sort_values("hab_x_tienda", ascending=False)
+    top = ", ".join(cand.state_name.head(5).tolist()[:-1]) + " y " + cand.state_name.head(5).tolist()[-1]
+
+    lead("Las ventas siguen a la población. Por eso, los estados con muchos habitantes por tienda y tiendas que venden bien son los primeros que conviene estudiar para una tienda nueva.")
+    st.markdown('<div class="note">Es una señal para priorizar, no un pronóstico. Con estos datos no se puede medir qué pasaría al abrir una tienda.</div>', unsafe_allow_html=True)
+    st.write("")
+    st.markdown(
+        '<div class="kpis">'
+        f'<div class="kpi"><div class="l">Habitantes y ventas</div><div class="v">{S["rho_pv"]:.2f}</div><div class="s">relación fuerte: las ventas siguen a la población</div></div>'
+        f'<div class="kpi"><div class="l">Habitantes por tienda</div><div class="v">{med_h:,.0f}</div><div class="s">en el estado típico</div></div>'
+        f'<div class="kpi"><div class="l">Estados para estudiar primero</div><div class="v">{len(cand)}<small>de {len(q)}</small></div>'
+        f'<div class="s">más personas por tienda y más ventas por tienda que el estado típico, con {MIN_REG} o más ventas en el archivo</div></div>'
+        '</div>', unsafe_allow_html=True)
+    st.write("")
+
+    d1, d2 = st.columns([1.15, 1], gap="medium")
+    with d1:
+        f = go.Figure()
+        otros = q[~q.cuadrante]
+        f.add_trace(go.Scatter(x=otros.hab_x_tienda, y=otros.ventas_por_tienda, mode="markers", name="Otros estados",
+                               customdata=otros[["state_name", "n_tiendas", "registros"]].values,
+                               hovertemplate="<b>%{customdata[0]}</b><br>Habitantes por tienda: %{x:,.0f}<br>Ventas por tienda: $%{y:,.0f}<br>Tiendas: %{customdata[1]:,}<extra></extra>",
+                               marker=dict(size=9, color="#5B7378", line=dict(color=CARD, width=1.2))))
+        if len(pocos):
+            f.add_trace(go.Scatter(x=pocos.hab_x_tienda, y=pocos.ventas_por_tienda, mode="markers", name=f"Pocas ventas en el archivo (menos de {MIN_REG})",
+                                   customdata=pocos[["state_name", "n_tiendas", "registros"]].values,
+                                   hovertemplate="<b>%{customdata[0]}</b><br>Habitantes por tienda: %{x:,.0f}<br>Ventas por tienda: $%{y:,.0f}<br>Solo %{customdata[2]:,} ventas en el archivo<extra></extra>",
+                                   marker=dict(size=10, symbol="circle-open", color=ACCENT, line=dict(color=ACCENT, width=2))))
+        f.add_trace(go.Scatter(x=cand.hab_x_tienda, y=cand.ventas_por_tienda, mode="markers+text", name="Para estudiar primero",
+                               text=cand.state_abbr, textposition="top center", textfont=dict(color=TEXT, size=11),
+                               customdata=cand[["state_name", "n_tiendas", "registros"]].values,
+                               hovertemplate="<b>%{customdata[0]}</b><br>Habitantes por tienda: %{x:,.0f}<br>Ventas por tienda: $%{y:,.0f}<br>Tiendas: %{customdata[1]:,}<extra></extra>",
+                               marker=dict(size=13, color=ACCENT, line=dict(color=CARD, width=1.6))))
+        f.add_vline(x=med_h, line=dict(color=MUTED, width=1, dash="dot"))
+        f.add_hline(y=med_v, line=dict(color=MUTED, width=1, dash="dot"))
+        lay(f, h=alto(560), mt=34)
+        f.update_xaxes(title="Habitantes por tienda", **logticks(q.hab_x_tienda))
+        f.update_yaxes(title="Ventas por tienda (USD)", **logticks(q.ventas_por_tienda, "$"))
+        panel("Habitantes por tienda y ventas por tienda", f, "an_dondeabrir",
+              "Cada punto es un estado. Las líneas punteadas marcan el estado típico. Arriba a la derecha están los candidatos.")
+    with d2:
+        with st.container(border=True):
+            st.markdown('<div class="sec">Estados para estudiar primero</div><div class="sec-s">De más a menos habitantes por tienda</div>', unsafe_allow_html=True)
+            tc = pd.DataFrame({"Estado": cand.state_name.values,
+                               "Habitantes por tienda": [f"{v:,.0f}" for v in cand.hab_x_tienda],
+                               "Ventas por tienda": [usd(v) for v in cand.ventas_por_tienda],
+                               "N.º de ventas": [f"{int(v):,}" for v in cand.registros]})
+            tabla_html(tc, num=("Habitantes por tienda", "Ventas por tienda", "N.º de ventas"), primera=True)
+    st.write("")
+    n1, n2 = st.columns(2, gap="medium")
+    with n1:
+        with st.container(border=True):
+            st.markdown('<div class="sec">Qué muestra</div>', unsafe_allow_html=True)
+            st.markdown(f'<div class="cap" style="font-size:.92rem">Las ventas crecen con la población (ρ = {S["rho_pv"]:.2f}). En {top} cada tienda atiende a más personas '
+                        f'que la del estado típico y vende más. Son los casos donde más se nota que hay gente sin una tienda cerca, y por eso los primeros que conviene estudiar.</div><div style="height:.4rem"></div>',
+                        unsafe_allow_html=True)
+    with n2:
+        with st.container(border=True):
+            st.markdown('<div class="sec">Qué no muestra</div>', unsafe_allow_html=True)
+            st.markdown(f'<div class="cap" style="font-size:.92rem">Que una tienda nueva vaya a vender. Al descontar la población, tener más tiendas no se asocia con más ventas '
+                        f'(ρ parcial = {sgn(S["rp"], 2)}). Tampoco incluye costos, competencia, permisos ni terreno, y las ventas no están acreditadas como de Walmart.</div><div style="height:.4rem"></div>',
+                        unsafe_allow_html=True)
+
+    with st.expander("Cómo se eligieron los estados"):
+        nombres_pocos = ", ".join(pocos.state_name.tolist()) if len(pocos) else "ninguno"
+        st.markdown(
+            f"Un estado entra a la lista si cumple tres condiciones: tiene más habitantes por tienda que el estado típico ({med_h:,.0f}), tiene más ventas por tienda que el estado típico "
+            f"({usd(med_v)}) y el archivo trae {MIN_REG} o más ventas suyas. Con menos de {MIN_REG} ventas, el promedio de un estado depende de muy pocos datos. "
+            f"Cumplen las dos primeras pero no la tercera: {nombres_pocos}.\n\n"
+            "Los habitantes por tienda salen del Censo 2020 y del listado de tiendas de noviembre de 2018. Las ventas son las del archivo, con fechas simuladas. "
+            "No se usa la relación entre habitantes por tienda y ventas por tienda como prueba, porque las dos medidas comparten el mismo divisor (las tiendas).")
