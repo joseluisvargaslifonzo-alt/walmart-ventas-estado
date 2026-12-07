@@ -41,7 +41,7 @@ def clear_sel():
 
 # ───────────────────────── encabezado y filtros ─────────────────────────
 st.markdown('<div class="page-h sm">Explorar los estados</div>'
-            '<div class="sub">Toca un estado del mapa para ver sus cifras. Las fechas de venta son simuladas.</div>',
+            '<div class="sub">Toca un estado del mapa para ver sus cifras.</div>',
             unsafe_allow_html=True)
 
 fb = st.columns([1.1, 1.1, 5], vertical_alignment="center")
@@ -51,7 +51,7 @@ with fb[0]:
         st.pills("Región", REGIONES, selection_mode="multi", default=REGIONES, key="f_reg", label_visibility="collapsed")
         st.markdown("**Presencia de tiendas** (cuántas tiene el estado)")
         st.pills("Presencia de tiendas", GRUPOS, selection_mode="multi", default=GRUPOS, key="f_gru", label_visibility="collapsed")
-        st.markdown("**Año**")
+        st.markdown("**Año** (fechas simuladas)")
         st.pills("Año", ANIOS, selection_mode="multi", default=ANIOS, key="f_anio", label_visibility="collapsed")
         st.markdown("**Categoría de producto**")
         st.pills("Categoría de producto", CATS, selection_mode="multi", default=CATS, key="f_cat", format_func=CAT_ES.get, label_visibility="collapsed")
@@ -113,7 +113,7 @@ else:
 st.markdown('<div class="kpis">'
             + kpi("Estados con ventas", f"{n}<small>de 52</small>", "de los que tienen tiendas")
             + kpi("Tiendas", f"{tiendas_f:,}", "listado de noviembre de 2018")
-            + kpi("Ventas", f"${tot_v / 1e6:,.2f}<small>M</small>", "USD, fechas simuladas")
+            + kpi("Ventas", f"${tot_v / 1e6:,.2f}<small>M</small>", "USD")
             + kpi("Ganancia", f"${tot_g / 1e6:,.2f}<small>M</small>", f"{tot_g / tot_v * 100:.1f} % de las ventas" if tot_v else "")
             + kpi("Ventas por tienda", f"${tot_v / act.n_tiendas.sum():,.0f}" if n else "–", "promedio")
             + hl + '</div>', unsafe_allow_html=True)
